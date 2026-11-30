@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 475,
-    "totalCount": 475,
+    "collectedRecords": 505,
+    "totalCount": 505,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010485"
+      "last": "20261130100010515"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -3344,6 +3344,216 @@
       "color": "green",
       "time": "1:35 PM",
       "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010486",
+      "number": 7,
+      "color": "green",
+      "time": "1:36 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010487",
+      "number": 3,
+      "color": "green",
+      "time": "1:37 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010488",
+      "number": 3,
+      "color": "green",
+      "time": "1:38 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010489",
+      "number": 4,
+      "color": "red",
+      "time": "1:39 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010490",
+      "number": 9,
+      "color": "green",
+      "time": "1:40 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010491",
+      "number": 0,
+      "color": "red,violet",
+      "time": "1:41 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010492",
+      "number": 0,
+      "color": "red,violet",
+      "time": "1:42 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010493",
+      "number": 6,
+      "color": "red",
+      "time": "1:43 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010494",
+      "number": 3,
+      "color": "green",
+      "time": "1:44 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010495",
+      "number": 7,
+      "color": "green",
+      "time": "1:45 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010496",
+      "number": 0,
+      "color": "red,violet",
+      "time": "1:46 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010497",
+      "number": 4,
+      "color": "red",
+      "time": "1:47 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010498",
+      "number": 8,
+      "color": "red",
+      "time": "1:48 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010499",
+      "number": 9,
+      "color": "green",
+      "time": "1:49 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010500",
+      "number": 7,
+      "color": "green",
+      "time": "1:50 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010501",
+      "number": 3,
+      "color": "green",
+      "time": "1:51 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010502",
+      "number": 0,
+      "color": "red,violet",
+      "time": "1:52 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010503",
+      "number": 9,
+      "color": "green",
+      "time": "1:53 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010504",
+      "number": 9,
+      "color": "green",
+      "time": "1:54 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010505",
+      "number": 9,
+      "color": "green",
+      "time": "1:55 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010506",
+      "number": 8,
+      "color": "red",
+      "time": "1:56 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010507",
+      "number": 6,
+      "color": "red",
+      "time": "1:57 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010508",
+      "number": 0,
+      "color": "red,violet",
+      "time": "1:58 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010509",
+      "number": 3,
+      "color": "green",
+      "time": "1:59 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010510",
+      "number": 0,
+      "color": "red,violet",
+      "time": "2:00 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010511",
+      "number": 9,
+      "color": "green",
+      "time": "2:01 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010512",
+      "number": 6,
+      "color": "red",
+      "time": "2:02 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010513",
+      "number": 0,
+      "color": "red,violet",
+      "time": "2:03 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010514",
+      "number": 2,
+      "color": "red",
+      "time": "2:04 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010515",
+      "number": 8,
+      "color": "red",
+      "time": "2:05 PM",
+      "bigSmall": "Big"
     }
   ]
 }
