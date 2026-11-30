@@ -1,30 +1,30 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T10:58:23.063574+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T10:59:04.662236+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
-- Records: **656**
-- Issue range: 20261130100010001 to 20261130100010656
-- Time range: **5:31 AM–4:26 PM**
+- Records: **658**
+- Issue range: 20261130100010001 to 20261130100010658
+- Time range: **5:31 AM–4:28 PM**
 - Missing issue ranges declared in source: **[]**
 
 ## Overall distribution
-- Big: **339 (51.68%)**; Small: **317 (48.32%)**
-- Odd: **330**; Even: **326**
-- Mean: **4.5823**; Sum: **3006**; Shannon entropy: **3.3153 bits**
+- Big: **340 (51.67%)**; Small: **318 (48.33%)**
+- Odd: **332**; Even: **326**
+- Mean: **4.5775**; Sum: **3012**; Shannon entropy: **3.3154 bits**
 
 | Number | Count | Share |
 |---:|---:|---:|
-| 0 | 68 | 10.37% |
-| 1 | 70 | 10.67% |
-| 2 | 55 | 8.38% |
-| 3 | 67 | 10.21% |
-| 4 | 57 | 8.69% |
-| 5 | 60 | 9.15% |
-| 6 | 71 | 10.82% |
-| 7 | 63 | 9.60% |
-| 8 | 75 | 11.43% |
-| 9 | 70 | 10.67% |
+| 0 | 68 | 10.33% |
+| 1 | 71 | 10.79% |
+| 2 | 55 | 8.36% |
+| 3 | 67 | 10.18% |
+| 4 | 57 | 8.66% |
+| 5 | 61 | 9.27% |
+| 6 | 71 | 10.79% |
+| 7 | 63 | 9.57% |
+| 8 | 75 | 11.40% |
+| 9 | 70 | 10.64% |
 
 ## Rolling windows
 
@@ -32,24 +32,24 @@
 |---:|---:|---:|
 | 20 | 10 | 10 |
 | 50 | 28 | 22 |
-| 100 | 53 | 47 |
+| 100 | 52 | 48 |
 
-## Results historically following latest number (7)
+## Results historically following latest number (5)
 
-Sample size: **62**
+Sample size: **60**
 
 | Next number | Count |
 |---:|---:|
-| 0 | 5 |
-| 1 | 10 |
-| 2 | 3 |
-| 3 | 8 |
-| 4 | 6 |
-| 5 | 4 |
-| 6 | 6 |
-| 7 | 7 |
-| 8 | 4 |
-| 9 | 9 |
+| 0 | 8 |
+| 1 | 9 |
+| 2 | 4 |
+| 3 | 1 |
+| 4 | 8 |
+| 5 | 9 |
+| 6 | 4 |
+| 7 | 6 |
+| 8 | 6 |
+| 9 | 5 |
 
 ## Most common consecutive pairs
 
@@ -57,7 +57,7 @@ Sample size: **62**
 |---|---:|
 | 9 → 8 | 13 |
 | 4 → 6 | 11 |
-| 7 → 1 | 10 |
+| 7 → 1 | 11 |
 | 6 → 8 | 10 |
 | 9 → 6 | 10 |
 | 6 → 0 | 10 |
