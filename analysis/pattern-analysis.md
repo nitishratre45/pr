@@ -70,3 +70,21 @@ Sample size: **70**
 - Each row is a historical observation, not a forecast.
 - Do not treat streaks, frequencies, or conditional counts as evidence that an outcome is due.
 - Random outcomes can remain unpredictable even when historical frequencies are uneven.
+
+## Practice update — target issue 20261130100010674
+
+- Actual result for 10673: **3**. Previous prediction **3, 6, 8** = **Hit** (rank 1).
+- Dataset current through **10673**; total **673** records.
+- Last 10: 3 (4x), 0 (2x).
+- Last 20: 3 (4x), 2/6/7 (3x each).
+- Last 50: 3 (9x), 6 (7x), 1/9 (6x).
+- Last 100: 3/6 (14x each), 1 (12x).
+- Last 200: 9 (25x), 0/3 (24x each).
+- Full-history leaders: 8 (76), 6 (74), 1 (72), 3/9 (71).
+- Following a 3 in the historical sequence (70 samples): 0 (10), 4/8 (9 each), 3 (8), 9 (7).
+- **Practice ranking for 10674: 6 → 8 → 0.** The recent 3-streak is noted but not treated as proof that 3 is due to stop; ranking balances longer-window strength and observed after-3 counts.
+- Status: **PENDING**.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010674 | 6, 8, 0 | Pending | Pending | Recent + long windows; after-3 transition context |
