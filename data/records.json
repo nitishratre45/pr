@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 692,
-    "totalCount": 692,
+    "collectedRecords": 702,
+    "totalCount": 702,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010692"
+      "last": "20261130100010702"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -4856,6 +4856,76 @@
       "issueNumber": "20261130100010692",
       "number": 7,
       "time": "5:02 PM",
+      "color": "green",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010693",
+      "number": 5,
+      "time": "5:03 PM",
+      "color": "green,violet",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010694",
+      "number": 4,
+      "time": "5:04 PM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010695",
+      "number": 2,
+      "time": "5:05 PM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010696",
+      "number": 2,
+      "time": "5:06 PM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010697",
+      "number": 5,
+      "time": "5:07 PM",
+      "color": "green,violet",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010698",
+      "number": 0,
+      "time": "5:08 PM",
+      "color": "red,violet",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010699",
+      "number": 4,
+      "time": "5:09 PM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010700",
+      "number": 7,
+      "time": "5:10 PM",
+      "color": "green",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010701",
+      "number": 6,
+      "time": "5:11 PM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010702",
+      "number": 9,
+      "time": "5:12 PM",
       "color": "green",
       "bigSmall": "Big"
     }
