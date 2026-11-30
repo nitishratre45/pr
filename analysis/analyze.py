@@ -1,18 +1,61 @@
 #!/usr/bin/env python3
-"""Validate records.json and rebuild derived analytics using Python stdlib."""
+"""Merge date-wise record files into data/all.json and rebuild analytics."""
 import json, math
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data" / "records.json"
+RECORDS_DIR = ROOT / "data" / "records"
+ALL_DATA = ROOT / "data" / "all.json"
 OUT_JSON = ROOT / "analysis" / "summary.json"
 OUT_MD = ROOT / "analysis" / "pattern-analysis.md"
 
+def load_all_records():
+    files = sorted(RECORDS_DIR.glob("*.json"))
+    if not files:
+        raise SystemExit("No date-wise JSON files found in data/records/")
+    records = []
+    missing_by_date = {}
+    source_files = []
+    for path in files:
+        daily = json.loads(path.read_text(encoding="utf-8"))
+        daily_records = daily.get("records")
+        if not isinstance(daily_records, list):
+            raise SystemExit(f"Invalid records array in {path}")
+        date = daily.get("metadata", {}).get("date", path.stem)
+        source_files.append(path.relative_to(ROOT).as_posix())
+        missing_by_date[date] = daily.get("metadata", {}).get("missingIssueRanges", [])
+        declared = daily.get("metadata", {}).get("collectedRecords")
+        if declared is not None and declared != len(daily_records):
+            raise SystemExit(f"Record count mismatch in {path}: metadata={declared}, actual={len(daily_records)}")
+        records.extend(daily_records)
+
+    records.sort(key=lambda r: r["issueNumber"])
+    ids = [r["issueNumber"] for r in records]
+    if len(ids) != len(set(ids)):
+        raise SystemExit("Duplicate issueNumber detected across date files")
+    metadata = {
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "dateCount": len(files),
+        "sourceFiles": source_files,
+        "collectedRecords": len(records),
+        "totalCount": len(records),
+        "issueRange": {"first": ids[0], "last": ids[-1]} if ids else {},
+        "sortOrder": "ascending",
+        "missingIssueRanges": missing_by_date,
+    }
+    if not records:
+        raise SystemExit("Combined dataset is empty")
+    ALL_DATA.write_text(
+        json.dumps({"metadata": metadata, "records": records}, indent=2, ensure_ascii=False) + "\\n",
+        encoding="utf-8",
+    )
+    return {"metadata": metadata}, records
+
+
 def main():
-    payload = json.loads(DATA.read_text(encoding="utf-8"))
-    records = sorted(payload["records"], key=lambda r: r["issueNumber"])
+    payload, records = load_all_records()
     if not records:
         raise SystemExit("Dataset is empty")
     ids = [r["issueNumber"] for r in records]
