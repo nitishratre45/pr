@@ -168,3 +168,137 @@ Only sequences appearing at least twice are shown.
 
 ## Source
 `data/records.json` (main branch). Analysis is reproducible from the records in that file.
+
+
+---
+
+# Extended Analysis (追加)
+
+## 11. Odd/Even analysis
+- Odd: **225 (49.45%)**
+- Even: **230 (50.55%)**
+
+| Transition | Count |
+|---|---:|
+| Odd → Odd | 114 |
+| Odd → Even | 110 |
+| Even → Odd | 111 |
+| Even → Even | 119 |
+
+## 12. Big/Small transition rates
+| Transition | Count | Share of all 454 transitions |
+|---|---:|---:|
+| Big → Big | 128 | 28.19% |
+| Big → Small | 110 | 24.23% |
+| Small → Big | 110 | 24.23% |
+| Small → Small | 106 | 23.35% |
+
+## 13. Full color-family transition matrix
+| Transition | Count |
+|---|---:|
+| Red → Red | 84 |
+| Red → Green | 68 |
+| Red → Red+Violet | 15 |
+| Red → Green+Violet | 18 |
+| Green → Red | 66 |
+| Green → Green | 80 |
+| Green → Red+Violet | 18 |
+| Green → Green+Violet | 15 |
+| Red+Violet → Red | 15 |
+| Red+Violet → Green | 20 |
+| Red+Violet → Red+Violet | 5 |
+| Red+Violet → Green+Violet | 5 |
+| Green+Violet → Red | 19 |
+| Green+Violet → Green | 12 |
+| Green+Violet → Red+Violet | 7 |
+| Green+Violet → Green+Violet | 7 |
+
+## 14. Most common exact number transitions (expanded)
+| Transition | Count |
+|---|---:|
+| 4 → 6 | 9 |
+| 1 → 0 | 8 |
+| 6 → 8 | 8 |
+| 8 → 0 | 8 |
+| 7 → 9 | 8 |
+| 2 → 2 | 7 |
+| 7 → 1 | 7 |
+| 8 → 4 | 7 |
+| 8 → 8 | 7 |
+| 0 → 3 | 7 |
+| 9 → 8 | 7 |
+| 5 → 5 | 7 |
+| 1 → 9 | 7 |
+| 5 → 0 | 7 |
+| 5 → 4 | 7 |
+| 8 → 1 | 7 |
+| 2 → 7 | 6 |
+| 4 → 3 | 6 |
+| 3 → 4 | 6 |
+| 3 → 8 | 6 |
+
+## 15. Same-number consecutive streaks
+Longest identical-number run: **3 in a row**.
+| Number | Run length | Record positions |
+|---:|---:|---|
+| 2 | 3 | 1–3 |
+| 9 | 3 | 169–171 |
+| 5 | 3 | 186–188 |
+| 6 | 3 | 343–345 |
+| 0 | 3 | 390–392 |
+
+Longest Big streak: **15** (positions 55–69).  
+Longest Small streak: **6** (positions 163–168).
+
+Other longest repeated-digit runs:
+| Number | Run length | Record positions |
+|---:|---:|---|
+| 2 | 3 | 1–3 |
+| 9 | 3 | 169–171 |
+| 5 | 3 | 186–188 |
+| 6 | 3 | 343–345 |
+| 0 | 3 | 390–392 |
+| 2 | 2 | 8–9 |
+| 3 | 2 | 12–13 |
+| 9 | 2 | 22–23 |
+| 8 | 2 | 50–51 |
+| 8 | 2 | 58–59 |
+| 5 | 2 | 60–61 |
+| 8 | 2 | 63–64 |
+| 8 | 2 | 73–74 |
+| 7 | 2 | 83–84 |
+| 7 | 2 | 87–88 |
+
+## 16. Latest rolling windows
+| Last N | Big | Small | Big rate | Odd | Even | Most frequent number |
+|---:|---:|---:|---:|---:|---:|---|
+| 10 | 3 | 7 | 30.00% | 5 | 5 | 0 (2) |
+| 20 | 8 | 12 | 40.00% | 8 | 12 | 2 (5) |
+| 30 | 10 | 20 | 33.33% | 11 | 19 | 2 (9) |
+| 50 | 16 | 34 | 32.00% | 22 | 28 | 2 (14) |
+| 100 | 46 | 54 | 46.00% | 48 | 52 | 2 (15) |
+
+## 17. Non-overlapping 50-record blocks
+| Positions | Big | Small | Odd | Even | Most frequent number |
+|---|---:|---:|---:|---:|---|
+| 1–50 | 25 | 25 | 22 | 28 | 2 (9) |
+| 51–100 | 36 | 14 | 26 | 24 | 8 (11) |
+| 101–150 | 26 | 24 | 28 | 22 | 4 (6) |
+| 151–200 | 26 | 24 | 22 | 28 | 0 (8) |
+| 201–250 | 23 | 27 | 23 | 27 | 1 (8) |
+| 251–300 | 26 | 24 | 29 | 21 | 1 (9) |
+| 301–350 | 28 | 22 | 24 | 26 | 6 (8) |
+| 351–400 | 29 | 21 | 27 | 23 | 0 (7) |
+| 401–450 | 18 | 32 | 21 | 29 | 2 (12) |
+| 451–455 | 1 | 4 | 3 | 2 | 2 (2) |
+
+## 18. Special-number follow-up patterns
+- Zero occurrences: **45**; five occurrences: **45**.
+- Number after 0 (454 eligible next-result opportunities): 0: 5, 1: 6, 2: 4, 3: 7, 4: 4, 5: 5, 6: 4, 7: 4, 8: 3, 9: 3.
+- Number after 5 (454 eligible next-result opportunities): 0: 7, 1: 4, 2: 3, 3: 1, 4: 7, 5: 7, 6: 4, 7: 5, 8: 5, 9: 2.
+
+## 19. Method and limits
+- All counts are calculated directly from the current ordered records; transitions use adjacent records only.
+- Rolling windows use the latest N records; 50-record blocks are non-overlapping and start from record 1.
+- Color family is derived from the recorded number using the stated classification: 0=Red+Violet, 5=Green+Violet, other even=Red, other odd=Green.
+- These are retrospective descriptive statistics. They do not establish causation, independence, a repeatable cycle, or a reliable next-result prediction.
