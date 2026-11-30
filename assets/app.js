@@ -1,4 +1,4 @@
-const DATA='data/records.json',KEY='pr-numberlab-predictions';
+const DATA='data/all.json',KEY='pr-numberlab-predictions';
 const $=id=>document.getElementById(id);
 let rows=[],limit=20,filter='all',query='',type='bigSmall',side='';
 const local=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return[]}};
