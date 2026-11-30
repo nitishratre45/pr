@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 640,
-    "totalCount": 640,
+    "collectedRecords": 641,
+    "totalCount": 641,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010640"
+      "last": "20261130100010641"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -4494,6 +4494,13 @@
       "color": "red",
       "time": "4:10 PM",
       "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010641",
+      "number": 0,
+      "color": "red,violet",
+      "time": "4:11 PM",
+      "bigSmall": "Small"
     }
   ]
 }
