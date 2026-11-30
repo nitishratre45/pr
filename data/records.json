@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "collectedRecords": 381,
+    "collectedRecords": 390,
     "totalCount": 500,
     "issueRange": {
-      "first": "20261130100010001",
+      "first": "20261129100011440",
       "last": "20261130100010391"
     },
     "sortOrder": "ascending",
@@ -12,7 +12,52 @@
   },
   "records": [
     {
+      "issueNumber": "20261129100011440",
+      "number": 4,
+      "color": "red"
+    },
+    {
       "issueNumber": "20261130100010001",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010002",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010003",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010004",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010005",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010006",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010007",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010008",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010009",
       "number": 2,
       "color": "red"
     },
