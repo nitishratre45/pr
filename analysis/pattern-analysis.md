@@ -1,12 +1,12 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T12:18:30.449668+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T12:32:36.690125+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
 - Records: **702**
 - Issue range: 20261130100010001 to 20261130100010702
 - Time range: **5:31 AM–5:12 PM**
-- Missing issue ranges declared in source: **[]**
+- Missing issue ranges declared in source: **{'30-11-2026': []}**
 
 ## Overall distribution
 - Big: **358 (51.0%)**; Small: **344 (49.0%)**
