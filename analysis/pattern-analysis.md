@@ -1,30 +1,30 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T10:20:20.941806+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T10:20:35.827858+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
-- Records: **618**
-- Issue range: 20261130100010001 to 20261130100010618
-- Time range: **5:31 AM–3:48 PM**
+- Records: **619**
+- Issue range: 20261130100010001 to 20261130100010619
+- Time range: **5:31 AM–3:49 PM**
 - Missing issue ranges declared in source: **[]**
 
 ## Overall distribution
-- Big: **320 (51.78%)**; Small: **298 (48.22%)**
-- Odd: **310**; Even: **308**
-- Mean: **4.5858**; Sum: **2834**; Shannon entropy: **3.316 bits**
+- Big: **321 (51.86%)**; Small: **298 (48.14%)**
+- Odd: **310**; Even: **309**
+- Mean: **4.588**; Sum: **2840**; Shannon entropy: **3.3159 bits**
 
 | Number | Count | Share |
 |---:|---:|---:|
-| 0 | 63 | 10.19% |
-| 1 | 66 | 10.68% |
-| 2 | 53 | 8.58% |
-| 3 | 62 | 10.03% |
-| 4 | 54 | 8.74% |
-| 5 | 58 | 9.39% |
-| 6 | 66 | 10.68% |
-| 7 | 59 | 9.55% |
-| 8 | 72 | 11.65% |
-| 9 | 65 | 10.52% |
+| 0 | 63 | 10.18% |
+| 1 | 66 | 10.66% |
+| 2 | 53 | 8.56% |
+| 3 | 62 | 10.02% |
+| 4 | 54 | 8.72% |
+| 5 | 58 | 9.37% |
+| 6 | 67 | 10.82% |
+| 7 | 59 | 9.53% |
+| 8 | 72 | 11.63% |
+| 9 | 65 | 10.50% |
 
 ## Rolling windows
 
@@ -36,7 +36,7 @@
 
 ## Results historically following latest number (6)
 
-Sample size: **65**
+Sample size: **66**
 
 | Next number | Count |
 |---:|---:|
@@ -46,7 +46,7 @@ Sample size: **65**
 | 3 | 6 |
 | 4 | 5 |
 | 5 | 4 |
-| 6 | 8 |
+| 6 | 9 |
 | 7 | 6 |
 | 8 | 10 |
 | 9 | 6 |

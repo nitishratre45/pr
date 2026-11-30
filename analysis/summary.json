@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T10:20:20.941806+00:00",
-  "recordCount": 618,
+  "generatedAt": "2026-11-30T10:20:35.827858+00:00",
+  "recordCount": 619,
   "firstIssue": "20261130100010001",
-  "lastIssue": "20261130100010618",
+  "lastIssue": "20261130100010619",
   "firstTime": "5:31 AM",
-  "lastTime": "3:48 PM",
+  "lastTime": "3:49 PM",
   "missingIssueRanges": [],
-  "mean": 4.5858,
-  "sum": 2834,
-  "big": 320,
+  "mean": 4.588,
+  "sum": 2840,
+  "big": 321,
   "small": 298,
   "odd": 310,
-  "even": 308,
-  "bigPct": 51.78,
-  "smallPct": 48.22,
+  "even": 309,
+  "bigPct": 51.86,
+  "smallPct": 48.14,
   "frequency": {
     "0": 63,
     "1": 66,
@@ -21,12 +21,12 @@
     "3": 62,
     "4": 54,
     "5": 58,
-    "6": 66,
+    "6": 67,
     "7": 59,
     "8": 72,
     "9": 65
   },
-  "entropyBits": 3.316,
+  "entropyBits": 3.3159,
   "recent": {
     "20": {
       "count": 20,
@@ -56,10 +56,10 @@
         "3": 5,
         "4": 3,
         "5": 7,
-        "6": 7,
+        "6": 8,
         "7": 3,
         "8": 6,
-        "9": 7
+        "9": 6
       }
     },
     "100": {
@@ -73,23 +73,23 @@
         "3": 9,
         "4": 10,
         "5": 12,
-        "6": 9,
+        "6": 10,
         "7": 7,
-        "8": 13,
+        "8": 12,
         "9": 12
       }
     }
   },
   "latest": {
-    "issueNumber": "20261130100010618",
+    "issueNumber": "20261130100010619",
     "number": 6,
     "color": "red",
-    "time": "3:48 PM",
+    "time": "3:49 PM",
     "bigSmall": "Big"
   },
   "afterLatestNumber": {
     "number": 6,
-    "sampleSize": 65,
+    "sampleSize": 66,
     "frequency": {
       "0": 8,
       "1": 4,
@@ -97,7 +97,7 @@
       "3": 6,
       "4": 5,
       "5": 4,
-      "6": 8,
+      "6": 9,
       "7": 6,
       "8": 10,
       "9": 6
@@ -157,7 +157,7 @@
   ],
   "bigSmallTransitions": {
     "Big": {
-      "Big": 172,
+      "Big": 173,
       "Small": 147
     },
     "Small": {
