@@ -28,42 +28,60 @@ function drawAnalysis(){
 }
 
 function modelScore(history){
- const n=history.length,last=history[n-1],full=Array(10).fill(0),recent=Array(10).fill(0),trans=Array(10).fill(0);
+ const n=history.length,last=history[n-1],full=Array(10).fill(0),w20=Array(10).fill(0),w50=Array(10).fill(0),w100=Array(10).fill(0),w200=Array(10).fill(0),trans=Array(10).fill(0);
  history.forEach(r=>full[r.number]++);
- history.slice(-50).forEach(r=>recent[r.number]++);
+ const windows=[[20,w20],[50,w50],[100,w100],[200,w200]];
+ windows.forEach(([size,arr])=>history.slice(-size).forEach(r=>arr[r.number]++));
  let samples=0;for(let i=0;i<n-1;i++)if(history[i].number===last.number){trans[history[i+1].number]++;samples++}
  const norm=a=>{const total=a.reduce((x,y)=>x+y,0);return a.map(v=>total?v/total:0)};
- const a=norm(full),b=norm(recent),c=norm(trans);
- // Blend long-run, recent-window and same-digit transition frequencies.
- const scores=Array.from({length:10},(_,digit)=>({digit,score:.25*a[digit]+.35*b[digit]+.40*c[digit],long:a[digit],recent:b[digit],transition:c[digit],transitionCount:trans[digit]}));
+ // Laplace smoothing prevents a small transition sample from assigning a hard zero.
+ const smooth=norm(trans.map(v=>v+1));
+ const a=norm(full),b=norm(w20),c=norm(w50),d=norm(w100),e=norm(w200);
+ // Diversified descriptive ranking: full history + four rolling windows + smoothed transitions.
+ // These are ranking scores, never calibrated probabilities.
+ const scores=Array.from({length:10},(_,digit)=>({
+  digit,
+  score:.20*a[digit]+.15*b[digit]+.15*c[digit]+.15*d[digit]+.10*e[digit]+.25*smooth[digit],
+  long:a[digit],recent20:b[digit],recent50:c[digit],recent100:d[digit],recent200:e[digit],
+  transition:smooth[digit],transitionCount:trans[digit]
+ }));
  scores.sort((x,y)=>y.score-x.score||x.digit-y.digit);
  return {scores,samples,last};
 }
 function evaluateModel(){
- const end=rows.length,start=Math.max(30,end-100);let tested=0,top3=0,top1=0,sideOK=0;
+ const end=rows.length,start=Math.max(200,end-100);
+ let tested=0,top3=0,top1=0,sideOK=0,fullTop3=0,recentTop3=0,fullTop1=0,recentTop1=0;
  for(let target=start;target<end;target++){
-  const history=rows.slice(0,target);if(history.length<30)continue;
+  const history=rows.slice(0,target);if(history.length<200)continue;
   const m=modelScore(history),actual=rows[target],best=m.scores.slice(0,3).map(x=>x.digit);
-  tested++;if(best.includes(actual.number))top3++;if(best[0]===actual.number)top1++;
+  const full=counts(history),recent=counts(history.slice(-50));
+  const rank=a=>a.map((count,digit)=>({digit,count})).sort((x,y)=>y.count-x.count||x.digit-y.digit).map(x=>x.digit);
+  const fullRank=rank(full),recentRank=rank(recent);
+  tested++;
+  if(best.includes(actual.number))top3++;if(best[0]===actual.number)top1++;
+  if(fullRank.slice(0,3).includes(actual.number))fullTop3++;
+  if(recentRank.slice(0,3).includes(actual.number))recentTop3++;
+  if(fullRank[0]===actual.number)fullTop1++;
+  if(recentRank[0]===actual.number)recentTop1++;
   const bigScore=history.filter(x=>x.bigSmall==='Big').length/history.length;
   if((bigScore>=.5?'Big':'Small')===actual.bigSmall)sideOK++;
  }
- return {tested,top3,top1,sideOK};
+ return {tested,top3,top1,sideOK,fullTop3,recentTop3,fullTop1,recentTop1};
 }
 function drawPredictionModel(){
- if(rows.length<31)return;
+ if(rows.length<201)return;
  const m=modelScore(rows),top=m.scores.slice(0,3),issue=(BigInt(rows.at(-1).issueNumber)+1n).toString(),bt=evaluateModel();
  const big=rows.filter(x=>x.bigSmall==='Big').length/rows.length;
  $('modelIssue').textContent=issue;
  $('modelSide').textContent=big>=.5?'Big':'Small';
  $('modelBacktest').textContent=bt.tested?pct(bt.top3,bt.tested):'—';
- $('modelExplanation').textContent='Score blends all-history frequency (25%), last 50 frequency (35%) and transitions after the latest digit (40%). These are ranking scores, not calibrated probabilities.';
- $('candidateCards').innerHTML=top.map((x,i)=>'<article class="candidate-card"><div class="candidate-rank">#'+(i+1)+'</div><strong>'+x.digit+'</strong><span>Model score '+(x.score*100).toFixed(1)+'</span><small>Transition: '+x.transitionCount+' · Long-run: '+pct(Math.round(x.long*1000),10)+'*</small><button class="candidate-use" data-model-digit="'+x.digit+'" data-model-issue="'+issue+'">Save as practice</button></article>').join('');
+ $('modelExplanation').textContent='Diversified ranking: all history 20%, last 20 15%, last 50 15%, last 100 15%, last 200 10%, smoothed transitions 25%. Scores are rankings, not probabilities.';
+ $('candidateCards').innerHTML=top.map((x,i)=>'<article class="candidate-card"><div class="candidate-rank">#'+(i+1)+'</div><strong>'+x.digit+'</strong><span>Ranking score '+(x.score*100).toFixed(1)+'</span><small>After latest: '+x.transitionCount+' · Last 20: '+(x.recent20*100).toFixed(1)+'%</small><button class="candidate-use" data-model-digit="'+x.digit+'" data-model-issue="'+issue+'">Save as practice</button></article>').join('');
  $('backtestSample').textContent=bt.tested+' prior issues tested';
  $('top3Rate').textContent=bt.tested?pct(bt.top3,bt.tested):'—';
  $('top1Rate').textContent=bt.tested?pct(bt.top1,bt.tested):'—';
  $('sideRate').textContent=bt.tested?pct(bt.sideOK,bt.tested):'—';
- $('backtestNote').textContent='Walk-forward test on up to the latest 100 completed issues. Top-3 means the actual digit appeared anywhere in the model’s three candidates. Small samples and changing distributions can make results unstable.';
+ $('backtestNote').textContent=bt.tested?'Walk-forward latest '+bt.tested+' issues: new model Top-3 '+pct(bt.top3,bt.tested)+'; all-history frequency '+pct(bt.fullTop3,bt.tested)+'; last-50 frequency '+pct(bt.recentTop3,bt.tested)+'. Top-1: new '+pct(bt.top1,bt.tested)+', all-history '+pct(bt.fullTop1,bt.tested)+', last-50 '+pct(bt.recentTop1,bt.tested)+'. Historical hit rates are not guarantees and may be noisy.':'Not enough history for a 200-record warm-up.';
 }
 
 function draw(){
