@@ -70,3 +70,25 @@ Sample size: **76**
 - Each row is a historical observation, not a forecast.
 - Do not treat streaks, frequencies, or conditional counts as evidence that an outcome is due.
 - Random outcomes can remain unpredictable even when historical frequencies are uneven.
+
+## Practice update — actual 10679 and target issue 20261130100010681
+
+- Actual result for **10679: 8** (4:49 PM, red, Big). Dataset now contains **679** records through 10679.
+- Earlier 10679 Top-3 forecast **3, 1, 6** = **Miss** (actual 8 was outside Top-3).
+- Earlier 10680 forecast **3, 1, 5** remains **PENDING**; actual 10680 has not been supplied.
+- Rolling digit frequencies through 10679:
+  - Last 10: 3 (3x), 0/1 (2x each).
+  - Last 20: 3 (5x), 0/1 (3x each), 2/6/8 (2x each).
+  - Last 30: 3 (7x), 1/6 (4x each), 0/2/7/8 (3x each).
+  - Last 50: 3 (9x), 1 (8x), 0/6 (6x), 8 (5x).
+  - Last 100: 1/3/6 (13x each), 5 (11x).
+  - Last 200: 9 (25x), 0 (24x), 3 (24x), 1/6/8 (22x each).
+  - Full history leaders: 8 (77), 1/6 (74), 3 (72), 0/9 (71).
+- Historical transitions after 8 (76 samples): 0, 4, 8 (9 each), then 5/6 (8 each).
+- **Practice ranking for 10681: 3 → 8 → 1.**
+- Rationale: 3 remains strongest across recent windows; 8 leads full history and is tied-highest after 8; 1 remains strong in recent windows. This is a descriptive ranking only, not a reliable prediction.
+- Status: **PENDING**.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010681 | 3, 8, 1 | Pending | Pending | Rolling windows + full history + transition after 8 |
