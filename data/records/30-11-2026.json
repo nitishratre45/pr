@@ -2,11 +2,11 @@
   "metadata": {
     "date": "30-11-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 1054,
-    "totalCount": 1054,
+    "collectedRecords": 1050,
+    "totalCount": 1050,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100011054"
+      "last": "20261130100011050"
     },
     "sortOrder": "ascending",
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
@@ -7364,34 +7364,6 @@
       "color": "red",
       "time": "11:00 PM",
       "bigSmall": "Small"
-    },
-    {
-      "issueNumber": "20261130100011051",
-      "number": 9,
-      "color": "green",
-      "time": "11:01 PM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "20261130100011052",
-      "number": 9,
-      "color": "green",
-      "time": "11:02 PM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "20261130100011053",
-      "number": 6,
-      "color": "red",
-      "time": "11:03 PM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "20261130100011054",
-      "number": 6,
-      "color": "red",
-      "time": "11:04 PM",
-      "bigSmall": "Big"
     }
   ]
 }
