@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "collectedRecords": 390,
+    "collectedRecords": 392,
     "totalCount": 500,
     "issueRange": {
       "first": "20261129100011440",
@@ -59,6 +59,16 @@
     {
       "issueNumber": "20261130100010009",
       "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010010",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010011",
+      "number": 4,
       "color": "red"
     },
     {
