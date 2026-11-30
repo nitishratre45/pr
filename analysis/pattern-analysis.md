@@ -1,54 +1,54 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T10:02:02.476705+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T10:13:52.491110+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
-- Records: **595**
-- Issue range: 20261130100010001 to 20261130100010595
-- Time range: **5:31 AM–3:25 PM**
+- Records: **612**
+- Issue range: 20261130100010001 to 20261130100010612
+- Time range: **5:31 AM–3:42 PM**
 - Missing issue ranges declared in source: **[]**
 
 ## Overall distribution
-- Big: **306 (51.43%)**; Small: **289 (48.57%)**
-- Odd: **295**; Even: **300**
-- Mean: **4.5697**; Sum: **2719**; Shannon entropy: **3.3151 bits**
+- Big: **314 (51.31%)**; Small: **298 (48.69%)**
+- Odd: **305**; Even: **307**
+- Mean: **4.567**; Sum: **2795**; Shannon entropy: **3.3157 bits**
 
 | Number | Count | Share |
 |---:|---:|---:|
-| 0 | 63 | 10.59% |
-| 1 | 63 | 10.59% |
-| 2 | 50 | 8.40% |
-| 3 | 60 | 10.08% |
-| 4 | 53 | 8.91% |
-| 5 | 53 | 8.91% |
-| 6 | 64 | 10.76% |
-| 7 | 58 | 9.75% |
-| 8 | 70 | 11.76% |
-| 9 | 61 | 10.25% |
+| 0 | 63 | 10.29% |
+| 1 | 66 | 10.78% |
+| 2 | 53 | 8.66% |
+| 3 | 62 | 10.13% |
+| 4 | 54 | 8.82% |
+| 5 | 55 | 8.99% |
+| 6 | 65 | 10.62% |
+| 7 | 59 | 9.64% |
+| 8 | 72 | 11.76% |
+| 9 | 63 | 10.29% |
 
 ## Rolling windows
 
 | Window | Big | Small |
 |---:|---:|---:|
 | 20 | 10 | 10 |
-| 50 | 22 | 28 |
-| 100 | 52 | 48 |
+| 50 | 26 | 24 |
+| 100 | 50 | 50 |
 
-## Results historically following latest number (2)
+## Results historically following latest number (8)
 
-Sample size: **49**
+Sample size: **71**
 
 | Next number | Count |
 |---:|---:|
-| 0 | 1 |
-| 1 | 6 |
-| 2 | 7 |
+| 0 | 9 |
+| 1 | 7 |
+| 2 | 5 |
 | 3 | 5 |
-| 4 | 0 |
-| 5 | 5 |
-| 6 | 6 |
+| 4 | 9 |
+| 5 | 7 |
+| 6 | 8 |
 | 7 | 6 |
-| 8 | 7 |
+| 8 | 9 |
 | 9 | 6 |
 
 ## Most common consecutive pairs
@@ -62,9 +62,9 @@ Sample size: **49**
 | 1 → 9 | 10 |
 | 3 → 4 | 9 |
 | 1 → 0 | 9 |
+| 2 → 8 | 9 |
 | 8 → 4 | 9 |
 | 9 → 6 | 9 |
-| 8 → 8 | 9 |
 
 ## Interpretation guardrails
 - Each row is a historical observation, not a forecast.
