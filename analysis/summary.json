@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T10:30:59.197861+00:00",
+  "generatedAt": "2026-11-30T10:33:13.304781+00:00",
   "recordCount": 630,
   "firstIssue": "20261130100010001",
   "lastIssue": "20261130100010630",
   "firstTime": "5:31 AM",
-  "lastTime": "",
+  "lastTime": "4:00 PM",
   "missingIssueRanges": [],
   "mean": 4.5841,
   "sum": 2888,
@@ -84,7 +84,7 @@
     "issueNumber": "20261130100010630",
     "number": 2,
     "color": "red",
-    "time": "",
+    "time": "4:00 PM",
     "bigSmall": "Small"
   },
   "afterLatestNumber": {
