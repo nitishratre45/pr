@@ -1,55 +1,55 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T17:35:22.266988+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T17:38:42.134549+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
-- Records: **1054**
-- Issue range: 20261130100010001 to 20261130100011054
-- Time range: **5:31 AM–11:04 PM**
+- Records: **1050**
+- Issue range: 20261130100010001 to 20261130100011050
+- Time range: **5:31 AM–11:00 PM**
 - Missing issue ranges declared in source: **{'01-12-2026': [], '30-11-2026': []}**
 
 ## Overall distribution
-- Big: **550 (52.18%)**; Small: **504 (47.82%)**
-- Odd: **528**; Even: **526**
-- Mean: **4.5958**; Sum: **4844**; Shannon entropy: **3.3186 bits**
+- Big: **546 (52.0%)**; Small: **504 (48.0%)**
+- Odd: **526**; Even: **524**
+- Mean: **4.5848**; Sum: **4814**; Shannon entropy: **3.3188 bits**
 
 | Number | Count | Share |
 |---:|---:|---:|
-| 0 | 111 | 10.53% |
-| 1 | 100 | 9.49% |
-| 2 | 92 | 8.73% |
-| 3 | 103 | 9.77% |
-| 4 | 98 | 9.30% |
-| 5 | 111 | 10.53% |
-| 6 | 109 | 10.34% |
-| 7 | 102 | 9.68% |
-| 8 | 116 | 11.01% |
-| 9 | 112 | 10.63% |
+| 0 | 111 | 10.57% |
+| 1 | 100 | 9.52% |
+| 2 | 92 | 8.76% |
+| 3 | 103 | 9.81% |
+| 4 | 98 | 9.33% |
+| 5 | 111 | 10.57% |
+| 6 | 107 | 10.19% |
+| 7 | 102 | 9.71% |
+| 8 | 116 | 11.05% |
+| 9 | 110 | 10.48% |
 
 ## Rolling windows
 
 | Window | Big | Small |
 |---:|---:|---:|
-| 20 | 14 | 6 |
-| 50 | 26 | 24 |
-| 100 | 55 | 45 |
+| 20 | 11 | 9 |
+| 50 | 23 | 27 |
+| 100 | 54 | 46 |
 
-## Results historically following latest number (6)
+## Results historically following latest number (2)
 
-Sample size: **108**
+Sample size: **91**
 
 | Next number | Count |
 |---:|---:|
-| 0 | 14 |
-| 1 | 6 |
-| 2 | 12 |
-| 3 | 10 |
-| 4 | 11 |
-| 5 | 9 |
-| 6 | 12 |
-| 7 | 10 |
-| 8 | 14 |
-| 9 | 10 |
+| 0 | 5 |
+| 1 | 7 |
+| 2 | 8 |
+| 3 | 11 |
+| 4 | 4 |
+| 5 | 10 |
+| 6 | 10 |
+| 7 | 11 |
+| 8 | 16 |
+| 9 | 9 |
 
 ## Most common consecutive pairs
 
