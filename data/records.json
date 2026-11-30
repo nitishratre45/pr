@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "collectedRecords": 371,
-    "totalCount": 371,
+    "collectedRecords": 377,
+    "totalCount": 500,
     "issueRange": {
       "first": "20261130100010001",
       "last": "20261130100010391"
@@ -965,6 +965,36 @@
       "issueNumber": "20261130100010201",
       "number": 1,
       "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010202",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010203",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010204",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010205",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010206",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010207",
+      "number": 8,
+      "color": "red"
     },
     {
       "issueNumber": "20261130100010212",
