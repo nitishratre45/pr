@@ -1,4 +1,5 @@
-name: Analyze data and deploy Number Lab
+name: Analyze data for Number Lab
+
 on:
   push:
     branches: [main]
@@ -9,13 +10,14 @@ on:
       - 'analysis/analyze.py'
       - '.github/workflows/analyze-and-deploy.yml'
   workflow_dispatch:
+
 permissions:
   contents: write
-  pages: write
-  id-token: write
+
 concurrency:
-  group: number-lab-pages
+  group: number-lab-analysis
   cancel-in-progress: true
+
 jobs:
   analyze:
     runs-on: ubuntu-latest
@@ -39,15 +41,3 @@ jobs:
             git commit -m "Refresh analytics from latest records"
             git push
           fi
-      - name: Upload static website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-  deploy:
-    runs-on: ubuntu-latest
-    needs: analyze
-    environment:
-      name: github-pages
-    steps:
-      - name: Deploy to GitHub Pages
-        uses: actions/deploy-pages@v4
