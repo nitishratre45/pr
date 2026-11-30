@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 445,
-    "totalCount": 445,
+    "collectedRecords": 455,
+    "totalCount": 455,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010445"
+      "last": "20261130100010455"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -2681,6 +2681,66 @@
       "number": 6,
       "color": "red",
       "time": "12:55 PM"
+    },
+    {
+      "issueNumber": "20261130100010446",
+      "number": 4,
+      "color": "red",
+      "time": "12:56 PM"
+    },
+    {
+      "issueNumber": "20261130100010447",
+      "number": 0,
+      "color": "red,violet",
+      "time": "12:57 PM"
+    },
+    {
+      "issueNumber": "20261130100010448",
+      "number": 7,
+      "color": "green",
+      "time": "12:58 PM"
+    },
+    {
+      "issueNumber": "20261130100010449",
+      "number": 5,
+      "color": "green,violet",
+      "time": "12:59 PM"
+    },
+    {
+      "issueNumber": "20261130100010450",
+      "number": 0,
+      "color": "red,violet",
+      "time": "1:00 PM"
+    },
+    {
+      "issueNumber": "20261130100010451",
+      "number": 2,
+      "color": "red",
+      "time": "1:01 PM"
+    },
+    {
+      "issueNumber": "20261130100010452",
+      "number": 1,
+      "color": "green",
+      "time": "1:02 PM"
+    },
+    {
+      "issueNumber": "20261130100010453",
+      "number": 2,
+      "color": "red",
+      "time": "1:03 PM"
+    },
+    {
+      "issueNumber": "20261130100010454",
+      "number": 9,
+      "color": "green",
+      "time": "1:04 PM"
+    },
+    {
+      "issueNumber": "20261130100010455",
+      "number": 3,
+      "color": "green",
+      "time": "1:05 PM"
     }
   ]
 }
