@@ -1,117 +1,16 @@
 {
   "metadata": {
-    "pageStart": 2,
-    "pageEnd": 19,
-    "suppliedPages": 38,
-    "collectedRecords": 380,
-    "totalCount": 500,
+    "collectedRecords": 371,
+    "totalCount": 371,
     "issueRange": {
-      "first": "20261129100011432",
+      "first": "20261130100010001",
       "last": "20261130100010391"
     },
     "sortOrder": "ascending",
-    "pagesIncluded": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19,
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      41
-    ],
-    "missingPages": [
-      1,
-      20,
-      40,
-      42,
-      43,
-      44,
-      45,
-      46,
-      47,
-      48,
-      49,
-      50
-    ],
-    "filePurpose": "single consolidated historical records file"
+    "filePurpose": "single consolidated records file starting from the specified issue",
+    "startFromIssue": "20261130100010001"
   },
   "records": [
-    {
-      "issueNumber": "20261129100011432",
-      "number": 2,
-      "color": "red"
-    },
-    {
-      "issueNumber": "20261129100011433",
-      "number": 1,
-      "color": "green"
-    },
-    {
-      "issueNumber": "20261129100011434",
-      "number": 7,
-      "color": "green"
-    },
-    {
-      "issueNumber": "20261129100011435",
-      "number": 2,
-      "color": "red"
-    },
-    {
-      "issueNumber": "20261129100011436",
-      "number": 1,
-      "color": "green"
-    },
-    {
-      "issueNumber": "20261129100011437",
-      "number": 8,
-      "color": "red"
-    },
-    {
-      "issueNumber": "20261129100011438",
-      "number": 0,
-      "color": "red,violet"
-    },
-    {
-      "issueNumber": "20261129100011439",
-      "number": 1,
-      "color": "green"
-    },
-    {
-      "issueNumber": "20261129100011440",
-      "number": 4,
-      "color": "red"
-    },
     {
       "issueNumber": "20261130100010001",
       "number": 2,
