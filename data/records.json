@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 561,
-    "totalCount": 561,
+    "collectedRecords": 571,
+    "totalCount": 571,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010571"
+      "last": "20261130100010581"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -3945,6 +3945,76 @@
       "number": 6,
       "color": "red",
       "time": "1:41 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010572",
+      "number": 9,
+      "color": "green",
+      "time": "1:42 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010573",
+      "number": 9,
+      "color": "green",
+      "time": "1:43 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010574",
+      "number": 8,
+      "color": "red",
+      "time": "1:44 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010575",
+      "number": 3,
+      "color": "green",
+      "time": "1:45 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010576",
+      "number": 8,
+      "color": "red",
+      "time": "1:46 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010577",
+      "number": 6,
+      "color": "red",
+      "time": "1:47 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010578",
+      "number": 1,
+      "color": "green",
+      "time": "1:48 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010579",
+      "number": 3,
+      "color": "green",
+      "time": "1:49 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010580",
+      "number": 6,
+      "color": "red",
+      "time": "1:50 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010581",
+      "number": 8,
+      "color": "red",
+      "time": "1:51 PM",
       "bigSmall": "Big"
     }
   ]
