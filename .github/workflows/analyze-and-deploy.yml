@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'data/records.json'
+      - 'data/records/**'
       - 'index.html'
       - 'assets/**'
       - 'analysis/analyze.py'
@@ -13,6 +13,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: number-lab-analysis
@@ -40,4 +42,13 @@ jobs:
             git add analysis/summary.json analysis/pattern-analysis.md
             git commit -m "Refresh analytics from latest records"
             git push
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
           fi
