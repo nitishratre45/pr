@@ -2,11 +2,11 @@
   "metadata": {
     "pageStart": 2,
     "pageEnd": 19,
-    "suppliedPages": 30,
-    "collectedRecords": 310,
+    "suppliedPages": 32,
+    "collectedRecords": 330,
     "totalCount": 500,
     "issueRange": {
-      "first": "20261130100010072",
+      "first": "20261130100010052",
       "last": "20261130100010391"
     },
     "sortOrder": "ascending",
@@ -40,7 +40,9 @@
       29,
       30,
       31,
-      32
+      32,
+      33,
+      34
     ],
     "missingPages": [
       20
@@ -48,6 +50,106 @@
     "filePurpose": "single consolidated historical records file"
   },
   "records": [
+    {
+      "issueNumber": "20261130100010052",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010053",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010054",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010055",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010056",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010057",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010058",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010059",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010060",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010061",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010062",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010063",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010064",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010065",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010066",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010067",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010068",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010069",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010070",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010071",
+      "number": 3,
+      "color": "green"
+    },
     {
       "issueNumber": "20261130100010072",
       "number": 6,
