@@ -48,7 +48,7 @@ def load_all_records():
     if not records:
         raise SystemExit("Combined dataset is empty")
     ALL_DATA.write_text(
-        json.dumps({"metadata": metadata, "records": records}, indent=2, ensure_ascii=False) + "\\n",
+        json.dumps({"metadata": metadata, "records": records}, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
     return {"metadata": metadata}, records
