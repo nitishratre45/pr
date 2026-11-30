@@ -198,9 +198,9 @@ Pearson correlation between the sequence and itself shifted by the stated lag.
 | 20 | 562 | -0.0471 |
 
 ## 13. Number-frequency entropy
-- Shannon entropy: **0.0000 bits**
+- Shannon entropy: **3.3145 bits**
 - Maximum for 10 equally frequent digits: **3.3219 bits**
-- Relative to maximum: **0.0%**
+- Relative to maximum: **99.8%**
 - Entropy describes the spread of observed frequencies, not future predictability.
 
 ## 14. Classification rules
