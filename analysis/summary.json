@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-11-30T11:13:23.445019+00:00",
-  "recordCount": 672,
+  "generatedAt": "2026-11-30T11:14:07.534679+00:00",
+  "recordCount": 673,
   "firstIssue": "20261130100010001",
-  "lastIssue": "20261130100010672",
+  "lastIssue": "20261130100010673",
   "firstTime": "5:31 AM",
-  "lastTime": "4:42 PM",
+  "lastTime": "4:43 PM",
   "missingIssueRanges": [],
-  "mean": 4.5655,
-  "sum": 3068,
+  "mean": 4.5632,
+  "sum": 3071,
   "big": 346,
-  "small": 326,
-  "odd": 338,
+  "small": 327,
+  "odd": 339,
   "even": 334,
-  "bigPct": 51.49,
-  "smallPct": 48.51,
+  "bigPct": 51.41,
+  "smallPct": 48.59,
   "frequency": {
     "0": 70,
     "1": 72,
     "2": 57,
-    "3": 70,
+    "3": 71,
     "4": 57,
     "5": 61,
     "6": 74,
@@ -26,7 +26,7 @@
     "8": 76,
     "9": 71
   },
-  "entropyBits": 3.3149,
+  "entropyBits": 3.3148,
   "recent": {
     "20": {
       "count": 20,
@@ -53,8 +53,8 @@
         "0": 5,
         "1": 6,
         "2": 4,
-        "3": 8,
-        "4": 3,
+        "3": 9,
+        "4": 2,
         "5": 3,
         "6": 7,
         "7": 4,
@@ -64,43 +64,43 @@
     },
     "100": {
       "count": 100,
-      "big": 52,
-      "small": 48,
+      "big": 51,
+      "small": 49,
       "frequency": {
         "0": 9,
         "1": 12,
         "2": 8,
-        "3": 13,
+        "3": 14,
         "4": 6,
         "5": 10,
         "6": 14,
         "7": 7,
         "8": 10,
-        "9": 11
+        "9": 10
       }
     }
   },
   "latest": {
-    "issueNumber": "20261130100010672",
-    "number": 9,
-    "time": "4:42 PM",
+    "issueNumber": "20261130100010673",
+    "number": 3,
+    "time": "4:43 PM",
     "color": "green",
-    "bigSmall": "Big"
+    "bigSmall": "Small"
   },
   "afterLatestNumber": {
-    "number": 9,
+    "number": 3,
     "sampleSize": 70,
     "frequency": {
-      "0": 3,
-      "1": 5,
+      "0": 10,
+      "1": 6,
       "2": 6,
-      "3": 5,
-      "4": 5,
-      "5": 7,
-      "6": 10,
-      "7": 8,
-      "8": 13,
-      "9": 8
+      "3": 8,
+      "4": 9,
+      "5": 3,
+      "6": 6,
+      "7": 6,
+      "8": 9,
+      "9": 7
     }
   },
   "topPairs": [
@@ -158,7 +158,7 @@
   "bigSmallTransitions": {
     "Big": {
       "Big": 183,
-      "Small": 162
+      "Small": 163
     },
     "Small": {
       "Big": 163,
