@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "date": "01-12-2026",
+    "dateSource": "Derived from issueNumber prefix YYYYMMDD",
+    "collectedRecords": 0,
+    "totalCount": 0,
+    "issueRange": {},
+    "sortOrder": "ascending",
+    "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
+    "bigSmallRule": "0-4 = Small; 5-9 = Big (derived from number)",
+    "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
+    "missingIssueRanges": []
+  },
+  "records": []
+}
