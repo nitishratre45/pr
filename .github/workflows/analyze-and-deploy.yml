@@ -13,8 +13,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: number-lab-analysis
@@ -36,21 +34,10 @@ jobs:
         run: python analysis/analyze.py
       - name: Commit refreshed analytics
         run: |
-          if [[ -n "$(git status --porcelain analysis/summary.json analysis/pattern-analysis.md)" ]]; then
+          if [[ -n "$(git status --porcelain data/all.json analysis/summary.json analysis/pattern-analysis.md)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add analysis/summary.json analysis/pattern-analysis.md
+            git add data/all.json analysis/summary.json analysis/pattern-analysis.md
             git commit -m "Refresh analytics from latest records"
             git push
           fi
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload site artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
