@@ -1,0 +1,1194 @@
+{
+  "metadata": {
+    "pageStart": 2,
+    "pageEnd": 19,
+    "suppliedPages": 23,
+    "collectedRecords": 230,
+    "totalCount": 500,
+    "issueRange": {
+      "first": "20261130100010152",
+      "last": "20261130100010391"
+    },
+    "sortOrder": "ascending",
+    "pagesIncluded": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "missingPages": [
+      20
+    ]
+  },
+  "records": [
+    {
+      "issueNumber": "20261130100010152",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010153",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010154",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010155",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010156",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010157",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010158",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010159",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010160",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010161",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010162",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010163",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010164",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010165",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010166",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010167",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010168",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010169",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010170",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010171",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010172",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010173",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010174",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010175",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010176",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010177",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010178",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010179",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010180",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010181",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010182",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010183",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010184",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010185",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010186",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010187",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010188",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010189",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010190",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010191",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010192",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010193",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010194",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010195",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010196",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010197",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010198",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010199",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010200",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010201",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010212",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010213",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010214",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010215",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010216",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010217",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010218",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010219",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010220",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010221",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010222",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010223",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010224",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010225",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010226",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010227",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010228",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010229",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010230",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010231",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010232",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010233",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010234",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010235",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010236",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010237",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010238",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010239",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010240",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010241",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010242",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010243",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010244",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010245",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010246",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010247",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010248",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010249",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010250",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010251",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010252",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010253",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010254",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010255",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010256",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010257",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010258",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010259",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010260",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010261",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010262",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010263",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010264",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010265",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010266",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010267",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010268",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010269",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010270",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010271",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010272",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010273",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010274",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010275",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010276",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010277",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010278",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010279",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010280",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010281",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010282",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010283",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010284",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010285",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010286",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010287",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010288",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010289",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010290",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010291",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010292",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010293",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010294",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010295",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010296",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010297",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010298",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010299",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010300",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010301",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010302",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010303",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010304",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010305",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010306",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010307",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010308",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010309",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010310",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010311",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010312",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010313",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010314",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010315",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010316",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010317",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010318",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010319",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010320",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010321",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010322",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010323",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010324",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010325",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010326",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010327",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010328",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010329",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010330",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010331",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010332",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010333",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010334",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010335",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010336",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010337",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010338",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010339",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010340",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010341",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010342",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010343",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010344",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010345",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010346",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010347",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010348",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010349",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010350",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010351",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010352",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010353",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010354",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010355",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010356",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010357",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010358",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010359",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010360",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010361",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010362",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010363",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010364",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010365",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010366",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010367",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010368",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010369",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010370",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010371",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010372",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010373",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010374",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010375",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010376",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010377",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010378",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010379",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010380",
+      "number": 7,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010381",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010382",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010383",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010384",
+      "number": 1,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010385",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010386",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010387",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010388",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010389",
+      "number": 5,
+      "color": "green,violet"
+    },
+    {
+      "issueNumber": "20261130100010390",
+      "number": 0,
+      "color": "red,violet"
+    },
+    {
+      "issueNumber": "20261130100010391",
+      "number": 0,
+      "color": "red,violet"
+    }
+  ]
+}
