@@ -1,0 +1,170 @@
+# Historical Pattern Analysis
+
+> Generated from `data/records.json` on 2026-11-30. This is descriptive analysis of historical results only—not a guaranteed prediction or betting signal. Random or independently generated outcomes may not follow past frequencies.
+
+## Dataset scope
+- Records: **455**
+- Issue range: `20261130100010001` to `20261130100010455`
+- Time range: **5:31 AM–1:05 PM**
+- Sum: **2083**; mean: **4.578**
+- Odd / even: **225 / 230**
+- Big (5–9) / Small (0–4): **238 / 217**
+
+## 1. Number frequency
+| Number | Count |
+|---:|---:|
+| 0 | 45 |
+| 1 | 47 |
+| 2 | 42 |
+| 3 | 45 |
+| 4 | 38 |
+| 5 | 45 |
+| 6 | 51 |
+| 7 | 45 |
+| 8 | 54 |
+| 9 | 43 |
+
+## 2. What followed each number (next-record history)
+| Current | Transitions | Next Big | Next Small | Big rate | Most common next numbers |
+|---:|---:|---:|---:|---:|---|
+| 0 | 45 | 19 | 26 | 42.2% | 0 (0,5), 1 (1,6), 2 (2,4) |
+| 1 | 47 | 22 | 25 | 46.8% | 0 (0,8), 1 (1,4), 2 (2,4) |
+| 2 | 42 | 27 | 15 | 64.3% | 0 (0,0), 1 (1,3), 2 (2,7) |
+| 3 | 44 | 20 | 24 | 45.5% | 0 (0,5), 1 (1,5), 2 (2,4) |
+| 4 | 38 | 22 | 16 | 57.9% | 0 (0,1), 1 (1,4), 2 (2,4) |
+| 5 | 45 | 23 | 22 | 51.1% | 0 (0,7), 1 (1,4), 2 (2,3) |
+| 6 | 51 | 28 | 23 | 54.9% | 0 (0,6), 1 (1,3), 2 (2,5) |
+| 7 | 45 | 25 | 20 | 55.6% | 0 (0,3), 1 (1,7), 2 (2,2) |
+| 8 | 54 | 26 | 28 | 48.1% | 0 (0,8), 1 (1,7), 2 (2,4) |
+| 9 | 43 | 26 | 17 | 60.5% | 0 (0,2), 1 (1,4), 2 (2,4) |
+
+## 3. Most common exact consecutive pairs
+| Pair | Count |
+|---|---:|
+| 4→6 | 9 |
+| 1→0 | 8 |
+| 6→8 | 8 |
+| 7→9 | 8 |
+| 8→0 | 8 |
+| 0→3 | 7 |
+| 1→9 | 7 |
+| 2→2 | 7 |
+| 5→0 | 7 |
+| 5→4 | 7 |
+| 5→5 | 7 |
+| 7→1 | 7 |
+| 8→1 | 7 |
+| 8→4 | 7 |
+| 8→8 | 7 |
+| 9→8 | 7 |
+| 0→1 | 6 |
+| 1→3 | 6 |
+| 2→6 | 6 |
+| 2→7 | 6 |
+
+## 4. Big/Small transition matrix
+| Transition | Count |
+|---|---:|
+| BB | 128 |
+| BS | 110 |
+| SB | 110 |
+| SS | 106 |
+- Longest Big streak: **15**
+- Longest Small streak: **6**
+
+## 5. Repeat-gap analysis
+Gap = number of records between two appearances; current gap counts records since the latest appearance.
+| Number | Occurrences | Average repeat gap | Maximum repeat gap | Current gap |
+|---:|---:|---:|---:|---:|
+| 0 | 45 | 9.64 | 34 | 5 |
+| 1 | 47 | 9.09 | 41 | 3 |
+| 2 | 42 | 11.02 | 76 | 2 |
+| 3 | 45 | 10.07 | 32 | 0 |
+| 4 | 38 | 11.92 | 40 | 9 |
+| 5 | 45 | 9.8 | 38 | 6 |
+| 6 | 51 | 8.78 | 33 | 10 |
+| 7 | 45 | 10.09 | 31 | 7 |
+| 8 | 54 | 7.75 | 28 | 28 |
+| 9 | 43 | 10.57 | 28 | 1 |
+
+## 6. Recent-window analysis
+| Last N | Big | Small | Odd | Even | Top 3 numbers |
+|---:|---:|---:|---:|---:|---|
+| 5 | 1 | 4 | 3 | 2 | 2 (2), 1 (1), 3 (1) |
+| 10 | 3 | 7 | 5 | 5 | 0 (2), 2 (2), 1 (1) |
+| 20 | 8 | 12 | 8 | 12 | 2 (5), 6 (3), 0 (2) |
+| 50 | 16 | 34 | 22 | 28 | 2 (14), 3 (7), 0 (5) |
+| 100 | 46 | 54 | 48 | 52 | 2 (15), 0 (12), 5 (11) |
+
+## 7. Last-two-result sequence history
+Only sequences appearing at least twice are shown; next outcomes are historical counts.
+| Last 2 | Samples | Next Big | Next Small | Top next numbers |
+|---|---:|---:|---:|---|
+| 4→6 | 9 | 6 | 3 | 4 (2), 6 (2), 7 (2) |
+| 1→0 | 8 | 3 | 5 | 1 (4), 3 (1), 5 (1) |
+| 6→8 | 8 | 4 | 4 | 4 (3), 8 (2), 2 (1) |
+| 8→0 | 8 | 4 | 4 | 3 (2), 5 (2), 0 (1) |
+| 7→9 | 8 | 6 | 2 | 8 (3), 5 (2), 1 (1) |
+| 2→2 | 7 | 4 | 3 | 3 (2), 2 (1), 6 (1) |
+| 7→1 | 7 | 2 | 5 | 2 (2), 0 (1), 1 (1) |
+| 8→4 | 7 | 4 | 3 | 3 (2), 8 (2), 9 (2) |
+| 8→8 | 7 | 4 | 3 | 1 (2), 5 (2), 0 (1) |
+| 0→3 | 7 | 3 | 4 | 4 (2), 2 (1), 3 (1) |
+| 9→8 | 7 | 4 | 3 | 8 (2), 0 (1), 1 (1) |
+| 5→5 | 7 | 4 | 3 | 0 (2), 1 (1), 5 (1) |
+| 1→9 | 7 | 4 | 3 | 6 (2), 7 (2), 1 (1) |
+| 5→0 | 7 | 3 | 4 | 5 (2), 0 (1), 1 (1) |
+| 5→4 | 7 | 5 | 2 | 6 (3), 1 (1), 3 (1) |
+| 8→1 | 7 | 6 | 1 | 5 (2), 6 (2), 7 (2) |
+| 2→7 | 6 | 3 | 3 | 1 (1), 2 (1), 4 (1) |
+| 4→3 | 6 | 2 | 4 | 4 (2), 2 (1), 3 (1) |
+| 3→4 | 6 | 5 | 1 | 5 (2), 6 (2), 3 (1) |
+| 3→8 | 6 | 4 | 2 | 6 (2), 1 (1), 4 (1) |
+
+## 8. Last-three-result sequence history
+Only sequences appearing at least twice are shown.
+| Last 3 | Samples | Next Big | Next Small | Top next numbers |
+|---|---:|---:|---:|---|
+| 1→0→1 | 4 | 1 | 3 | 0 (1), 1 (1), 3 (1) |
+| 6→8→4 | 3 | 2 | 1 | 3 (1), 8 (1), 9 (1) |
+| 7→9→8 | 3 | 2 | 1 | 1 (1), 8 (1), 9 (1) |
+| 5→4→6 | 3 | 2 | 1 | 7 (2), 4 (1) |
+| 4→6→4 | 2 | 1 | 1 | 2 (1), 8 (1) |
+| 6→4→2 | 2 | 1 | 1 | 2 (1), 7 (1) |
+| 5→8→9 | 2 | 0 | 2 | 3 (1), 4 (1) |
+| 7→1→2 | 2 | 2 | 0 | 8 (2) |
+| 1→2→8 | 2 | 1 | 1 | 0 (1), 5 (1) |
+| 5→6→8 | 2 | 1 | 1 | 4 (1), 8 (1) |
+| 8→4→3 | 2 | 0 | 2 | 2 (1), 4 (1) |
+| 8→2→8 | 2 | 2 | 0 | 8 (1), 9 (1) |
+| 2→8→8 | 2 | 1 | 1 | 0 (1), 6 (1) |
+| 8→0→3 | 2 | 0 | 2 | 2 (1), 4 (1) |
+| 0→3→4 | 2 | 2 | 0 | 5 (1), 6 (1) |
+| 3→4→5 | 2 | 2 | 0 | 5 (1), 7 (1) |
+| 5→7→9 | 2 | 2 | 0 | 5 (1), 8 (1) |
+| 9→8→8 | 2 | 1 | 1 | 1 (1), 5 (1) |
+| 8→8→5 | 2 | 2 | 0 | 5 (1), 7 (1) |
+| 6→8→8 | 2 | 2 | 0 | 5 (1), 7 (1) |
+
+## 9. 91-record time blocks
+| Record range | Big | Small | Green family | Red family | Zero | Five |
+|---|---:|---:|---:|---:|---:|---:|
+| 1-91 | 53 | 38 | 44 | 47 | 6 | 12 |
+| 92-182 | 50 | 41 | 45 | 46 | 8 | 9 |
+| 183-273 | 47 | 44 | 44 | 47 | 10 | 8 |
+| 274-364 | 49 | 42 | 51 | 40 | 9 | 7 |
+| 365-455 | 39 | 52 | 41 | 50 | 12 | 9 |
+
+## 10. Classification rules
+- 0–4 = Small; 5–9 = Big
+- Odd = green; even = red
+- 0 = red + violet; 5 = green + violet
+
+## Interpretation notes
+- Frequency, pair counts, streaks, gaps and conditional rates describe this sample only.
+- Small sample sizes—especially last-two/last-three sequences—can make percentages unstable.
+- A high historical frequency does not make a number “due” or more likely next time.
+- Use this report for record-keeping and exploration, not as a reliable prediction model.
+
+## Source
+`data/records.json` (main branch). Analysis is reproducible from the records in that file.
