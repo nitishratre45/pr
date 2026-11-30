@@ -90,4 +90,10 @@ Sample size: **57**
 
 | Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
 |---|---|---|---|---|
-| 20261130100010687 | 3, 1, 8 | Pending | Pending | Refreshed all-digit windows + full history + transition after 2 |
+| 20261130100010687 | 3, 1, 8 | 3 | Hit | Actual 3 matched Top-3 (rank 1) |
+
+## Actual result update — issue 20261130100010687
+
+- Actual **10687: 3** (4:57 PM, green, Small).
+- Dataset now contains **687** records through 10687.
+- Practice forecast **3 → 1 → 8** = **Hit, rank 1**.
