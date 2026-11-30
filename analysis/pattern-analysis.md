@@ -302,3 +302,122 @@ Other longest repeated-digit runs:
 - Rolling windows use the latest N records; 50-record blocks are non-overlapping and start from record 1.
 - Color family is derived from the recorded number using the stated classification: 0=Red+Violet, 5=Green+Violet, other even=Red, other odd=Green.
 - These are retrospective descriptive statistics. They do not establish causation, independence, a repeatable cycle, or a reliable next-result prediction.
+
+
+---
+
+# Advanced Sequence & Statistical Analysis (追加)
+
+## 20. Three-number sequence patterns
+Only triples observed at least twice are shown; next result is the record immediately after the triple.
+| Previous 3 numbers | Samples | Next Big | Next Small | Top next values |
+|---|---:|---:|---:|---|
+| 1→0→1 | 4 | 1 | 3 | 0 (1), 1 (1), 3 (1) |
+| 6→8→4 | 3 | 2 | 1 | 3 (1), 8 (1), 9 (1) |
+| 7→9→8 | 3 | 2 | 1 | 1 (1), 8 (1), 9 (1) |
+| 5→4→6 | 3 | 2 | 1 | 7 (2), 4 (1) |
+| 4→6→4 | 2 | 1 | 1 | 2 (1), 8 (1) |
+| 6→4→2 | 2 | 1 | 1 | 2 (1), 7 (1) |
+| 5→8→9 | 2 | 0 | 2 | 3 (1), 4 (1) |
+| 7→1→2 | 2 | 2 | 0 | 8 (2) |
+| 1→2→8 | 2 | 1 | 1 | 0 (1), 5 (1) |
+| 5→6→8 | 2 | 1 | 1 | 4 (1), 8 (1) |
+| 8→4→3 | 2 | 0 | 2 | 2 (1), 4 (1) |
+| 8→2→8 | 2 | 2 | 0 | 8 (1), 9 (1) |
+| 2→8→8 | 2 | 1 | 1 | 0 (1), 6 (1) |
+| 8→0→3 | 2 | 0 | 2 | 2 (1), 4 (1) |
+| 0→3→4 | 2 | 2 | 0 | 5 (1), 6 (1) |
+| 3→4→5 | 2 | 2 | 0 | 5 (1), 7 (1) |
+| 5→7→9 | 2 | 2 | 0 | 5 (1), 8 (1) |
+| 9→8→8 | 2 | 1 | 1 | 1 (1), 5 (1) |
+| 8→8→5 | 2 | 2 | 0 | 5 (1), 7 (1) |
+| 6→8→8 | 2 | 2 | 0 | 5 (1), 7 (1) |
+| 7→9→5 | 2 | 2 | 0 | 6 (1), 8 (1) |
+| 3→6→8 | 2 | 2 | 0 | 7 (1), 8 (1) |
+| 7→7→3 | 2 | 1 | 1 | 1 (1), 5 (1) |
+| 3→5→7 | 2 | 2 | 0 | 7 (1), 8 (1) |
+| 5→7→7 | 2 | 1 | 1 | 4 (1), 9 (1) |
+
+## 21. Lag autocorrelation of raw number values
+Pearson correlation between the sequence and itself shifted by the stated number of records. Descriptive only; not proof of a predictive signal.
+| Lag | Paired observations | Correlation |
+|---:|---:|---:|
+| 1 | 454 | 0.0448 |
+| 2 | 453 | 0.0152 |
+| 3 | 452 | -0.0245 |
+| 4 | 451 | -0.0172 |
+| 5 | 450 | 0.0119 |
+| 6 | 449 | 0.0302 |
+| 7 | 448 | 0.0327 |
+| 8 | 447 | 0.0010 |
+| 9 | 446 | 0.0477 |
+| 10 | 445 | -0.0548 |
+| 11 | 444 | -0.0330 |
+| 12 | 443 | 0.0539 |
+| 13 | 442 | -0.0084 |
+| 14 | 441 | -0.0798 |
+| 15 | 440 | -0.0513 |
+| 16 | 439 | -0.0646 |
+| 17 | 438 | 0.0054 |
+| 18 | 437 | 0.1088 |
+| 19 | 436 | -0.0397 |
+| 20 | 435 | -0.0169 |
+
+## 22. Conditional next-result analysis by current category
+| Current category | Samples | Next Big | Next Small | Next Big rate | Top next numbers |
+|---|---:|---:|---:|---:|---|
+| Current Big | 238 | 128 | 110 | 53.8% | 8 (30), 6 (27), 0 (26) |
+| Current Small | 216 | 110 | 106 | 50.9% | 3 (28), 6 (24), 8 (24) |
+| Current Odd | 224 | 116 | 108 | 51.8% | 8 (26), 0 (25), 1 (24) |
+| Current Even | 230 | 122 | 108 | 53.0% | 6 (31), 8 (28), 3 (25) |
+| Current 0 | 45 | 19 | 26 | 42.2% | 3 (7), 1 (6), 0 (5) |
+| Current 5 | 45 | 23 | 22 | 51.1% | 0 (7), 4 (7), 5 (7) |
+
+## 23. Same-digit run-length distribution
+- Total runs: **405**; runs of length 2+: **45**; longest: **3**.
+| Run length | Number of runs |
+|---:|---:|
+| 1 | 360 |
+| 2 | 40 |
+| 3 | 5 |
+
+## 24. Non-overlapping 25-record trend blocks
+| Positions | Big | Small | Big rate | Most frequent number |
+|---|---:|---:|---:|---|
+| 1–25 | 12 | 13 | 48.0% | 2 (5) |
+| 26–50 | 13 | 12 | 52.0% | 8 (5) |
+| 51–75 | 20 | 5 | 80.0% | 8 (7) |
+| 76–100 | 16 | 9 | 64.0% | 5 (4) |
+| 101–125 | 11 | 14 | 44.0% | 1 (4) |
+| 126–150 | 15 | 10 | 60.0% | 9 (5) |
+| 151–175 | 14 | 11 | 56.0% | 9 (5) |
+| 176–200 | 12 | 13 | 48.0% | 0 (4) |
+| 201–225 | 11 | 14 | 44.0% | 1 (6) |
+| 226–250 | 12 | 13 | 48.0% | 0 (4) |
+| 251–275 | 15 | 10 | 60.0% | 6 (5) |
+| 276–300 | 11 | 14 | 44.0% | 1 (7) |
+| 301–325 | 15 | 10 | 60.0% | 9 (5) |
+| 326–350 | 13 | 12 | 52.0% | 6 (5) |
+| 351–375 | 16 | 9 | 64.0% | 5 (4) |
+| 376–400 | 13 | 12 | 52.0% | 0 (6) |
+| 401–425 | 9 | 16 | 36.0% | 3 (6) |
+| 426–450 | 9 | 16 | 36.0% | 2 (7) |
+| 451–455 | 1 | 4 | 20.0% | 2 (2) |
+
+## 25. Historical matches for the current ending sequence
+Earlier occurrences only; the final record itself has no known next result.
+| Ending length | Current sequence | Earlier matches | Next Big | Next Small | Big rate | Historical next values |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | 3 | 44 | 20 | 24 | 45.5% | 0 (5), 1 (5), 2 (4), 3 (4), 4 (6), 5 (3), 6 (3), 7 (5), 8 (6), 9 (3) |
+| 2 | 9→3 | 3 | 2 | 1 | 66.7% | 4 (1), 6 (2) |
+| 3 | 2→9→3 | 0 | 0 | 0 | — | — |
+
+## 26. Number-frequency entropy
+- Shannon entropy: **3.3157 bits**; maximum for 10 equally frequent digits: **3.3219 bits**.
+- Entropy relative to maximum: **99.81%**.
+- This measures spread in digit frequencies, not future predictability.
+
+## Statistical cautions
+- Correlations and conditional percentages can arise by chance.
+- Always interpret rates alongside sample counts; short sequence matches are especially sparse.
+- This report is retrospective and does not guarantee or establish the next result.
