@@ -70,3 +70,23 @@ Sample size: **71**
 - Each row is a historical observation, not a forecast.
 - Do not treat streaks, frequencies, or conditional counts as evidence that an outcome is due.
 - Random outcomes can remain unpredictable even when historical frequencies are uneven.
+
+## Practice update — target issue 20261130100010678
+
+- Actual result for 10676: **3**. Prediction **3, 1, 6** = **Hit** (rank 1).
+- Issue 10677 was not supplied yet; do not mark its provisional forecast as actual.
+- Dataset current through **10676**; total **676** records.
+- Last 10: 3 (4x), 0 (2x).
+- Last 20: 3 (5x), 0/1/6 (3x each).
+- Last 30: 3 (7x), 6/7 (4x each).
+- Last 50: 3 (10x), 1 (7x), 0/6 (6x each).
+- Last 100: 3/6 (14x), 1 (13x).
+- Last 200: 0/9 (25x), 3 (24x), 6 (22x).
+- Full-history leaders: 8 (76), 6 (74), 1 (73), 3 (72).
+- After a 3 (71 samples): 0 (11), 4/8 (9 each), 3 (8).
+- **Practice ranking for 10678: 3 → 6 → 0.**
+- Status: **PENDING**. This ranking is based on the available dataset through 10676 only; issue 10677 is not yet known.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010678 | 3, 6, 0 | Pending | Pending | Multi-window + full history + after-3 transition; 10677 result unavailable |
