@@ -28,45 +28,33 @@ function drawAnalysis(){
 }
 
 function modelScore(history){
- const n=history.length,last=history[n-1],full=Array(10).fill(0),w20=Array(10).fill(0),w50=Array(10).fill(0),w100=Array(10).fill(0),w200=Array(10).fill(0),trans=Array(10).fill(0);
+ const full=Array(10).fill(0),recent50=Array(10).fill(0);
  history.forEach(r=>full[r.number]++);
- const windows=[[20,w20],[50,w50],[100,w100],[200,w200]];
- windows.forEach(([size,arr])=>history.slice(-size).forEach(r=>arr[r.number]++));
- let samples=0;for(let i=0;i<n-1;i++)if(history[i].number===last.number){trans[history[i+1].number]++;samples++}
+ history.slice(-50).forEach(r=>recent50[r.number]++);
  const norm=a=>{const total=a.reduce((x,y)=>x+y,0);return a.map(v=>total?v/total:0)};
- // Laplace smoothing prevents a small transition sample from assigning a hard zero.
- const smooth=norm(trans.map(v=>v+1));
- const a=norm(full),b=norm(w20),c=norm(w50),d=norm(w100),e=norm(w200);
- // Diversified descriptive ranking: full history + four rolling windows + smoothed transitions.
- // These are ranking scores, never calibrated probabilities.
+ const a=norm(full),b=norm(recent50);
+ // Walk-forward testing showed the blended transition model underperformed the
+ // simple all-history frequency baseline on this dataset. Keep full-history
+ // frequency as the primary ranking; recent frequency is displayed as context.
  const scores=Array.from({length:10},(_,digit)=>({
-  digit,
-  score:.20*a[digit]+.15*b[digit]+.15*c[digit]+.15*d[digit]+.10*e[digit]+.25*smooth[digit],
-  long:a[digit],recent20:b[digit],recent50:c[digit],recent100:d[digit],recent200:e[digit],
-  transition:smooth[digit],transitionCount:trans[digit]
+  digit,score:a[digit],long:a[digit],recent:b[digit],transition:0,transitionCount:0
  }));
  scores.sort((x,y)=>y.score-x.score||x.digit-y.digit);
- return {scores,samples,last};
+ return {scores,last:history.at(-1)};
 }
 function evaluateModel(){
- const end=rows.length,start=Math.max(200,end-100);
- let tested=0,top3=0,top1=0,sideOK=0,fullTop3=0,recentTop3=0,fullTop1=0,recentTop1=0;
+ const end=rows.length,start=Math.max(200,end-100);let tested=0,top3=0,top1=0,sideOK=0,recentTop3=0,recentTop1=0;
  for(let target=start;target<end;target++){
   const history=rows.slice(0,target);if(history.length<200)continue;
   const m=modelScore(history),actual=rows[target],best=m.scores.slice(0,3).map(x=>x.digit);
-  const full=counts(history),recent=counts(history.slice(-50));
-  const rank=a=>a.map((count,digit)=>({digit,count})).sort((x,y)=>y.count-x.count||x.digit-y.digit).map(x=>x.digit);
-  const fullRank=rank(full),recentRank=rank(recent);
-  tested++;
-  if(best.includes(actual.number))top3++;if(best[0]===actual.number)top1++;
-  if(fullRank.slice(0,3).includes(actual.number))fullTop3++;
-  if(recentRank.slice(0,3).includes(actual.number))recentTop3++;
-  if(fullRank[0]===actual.number)fullTop1++;
-  if(recentRank[0]===actual.number)recentTop1++;
+  const recent=counts(history.slice(-50)).map((count,digit)=>({digit,count})).sort((a,b)=>b.count-a.count||a.digit-b.digit).map(x=>x.digit);
+  tested++;if(best.includes(actual.number))top3++;if(best[0]===actual.number)top1++;
+  if(recent.slice(0,3).includes(actual.number))recentTop3++;
+  if(recent[0]===actual.number)recentTop1++;
   const bigScore=history.filter(x=>x.bigSmall==='Big').length/history.length;
   if((bigScore>=.5?'Big':'Small')===actual.bigSmall)sideOK++;
  }
- return {tested,top3,top1,sideOK,fullTop3,recentTop3,fullTop1,recentTop1};
+ return {tested,top3,top1,sideOK,recentTop3,recentTop1};
 }
 function drawPredictionModel(){
  if(rows.length<201)return;
@@ -75,13 +63,13 @@ function drawPredictionModel(){
  $('modelIssue').textContent=issue;
  $('modelSide').textContent=big>=.5?'Big':'Small';
  $('modelBacktest').textContent=bt.tested?pct(bt.top3,bt.tested):'—';
- $('modelExplanation').textContent='Diversified ranking: all history 20%, last 20 15%, last 50 15%, last 100 15%, last 200 10%, smoothed transitions 25%. Scores are rankings, not probabilities.';
- $('candidateCards').innerHTML=top.map((x,i)=>'<article class="candidate-card"><div class="candidate-rank">#'+(i+1)+'</div><strong>'+x.digit+'</strong><span>Ranking score '+(x.score*100).toFixed(1)+'</span><small>After latest: '+x.transitionCount+' · Last 20: '+(x.recent20*100).toFixed(1)+'%</small><button class="candidate-use" data-model-digit="'+x.digit+'" data-model-issue="'+issue+'">Save as practice</button></article>').join('');
+ $('modelExplanation').textContent='Primary ranking uses complete-history digit frequency. Last-50 frequency is shown as context, not blended into the pick. Scores are historical shares, not future probabilities.';
+ $('candidateCards').innerHTML=top.map((x,i)=>'<article class="candidate-card"><div class="candidate-rank">#'+(i+1)+'</div><strong>'+x.digit+'</strong><span>Historical share '+(x.score*100).toFixed(1)+'%</span><small>Last 50 share '+(x.recent*100).toFixed(1)+'%</small><button class="candidate-use" data-model-digit="'+x.digit+'" data-model-issue="'+issue+'">Save as practice</button></article>').join('');
  $('backtestSample').textContent=bt.tested+' prior issues tested';
  $('top3Rate').textContent=bt.tested?pct(bt.top3,bt.tested):'—';
  $('top1Rate').textContent=bt.tested?pct(bt.top1,bt.tested):'—';
  $('sideRate').textContent=bt.tested?pct(bt.sideOK,bt.tested):'—';
- $('backtestNote').textContent=bt.tested?'Walk-forward latest '+bt.tested+' issues: new model Top-3 '+pct(bt.top3,bt.tested)+'; all-history frequency '+pct(bt.fullTop3,bt.tested)+'; last-50 frequency '+pct(bt.recentTop3,bt.tested)+'. Top-1: new '+pct(bt.top1,bt.tested)+', all-history '+pct(bt.fullTop1,bt.tested)+', last-50 '+pct(bt.recentTop1,bt.tested)+'. Historical hit rates are not guarantees and may be noisy.':'Not enough history for a 200-record warm-up.';
+ $('backtestNote').textContent=bt.tested?'Walk-forward latest '+bt.tested+' issues: all-history Top-3 '+pct(bt.top3,bt.tested)+', Top-1 '+pct(bt.top1,bt.tested)+'. Last-50-only Top-3 '+pct(bt.recentTop3,bt.tested)+', Top-1 '+pct(bt.recentTop1,bt.tested)+'. Uniform-random reference is about 30% Top-3 and 10% Top-1; observed history does not establish predictive edge.':'Not enough history for a 200-record warm-up.';
 }
 
 function draw(){
