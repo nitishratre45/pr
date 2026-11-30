@@ -40,7 +40,7 @@ function modelScore(history){
  return {scores,samples,last};
 }
 function evaluateModel(){
- const end=rows.length,start=Math.max(100,end-101);let tested=0,top3=0,top1=0,sideOK=0;
+ const end=rows.length,start=Math.max(30,end-100);let tested=0,top3=0,top1=0,sideOK=0;
  for(let target=start;target<end;target++){
   const history=rows.slice(0,target);if(history.length<30)continue;
   const m=modelScore(history),actual=rows[target],best=m.scores.slice(0,3).map(x=>x.digit);
