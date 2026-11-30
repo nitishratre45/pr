@@ -2,11 +2,11 @@
   "metadata": {
     "pageStart": 2,
     "pageEnd": 19,
-    "suppliedPages": 32,
-    "collectedRecords": 330,
+    "suppliedPages": 33,
+    "collectedRecords": 340,
     "totalCount": 500,
     "issueRange": {
-      "first": "20261130100010052",
+      "first": "20261130100010042",
       "last": "20261130100010391"
     },
     "sortOrder": "ascending",
@@ -42,14 +42,81 @@
       31,
       32,
       33,
-      34
+      34,
+      36
     ],
     "missingPages": [
-      20
+      1,
+      20,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
     ],
     "filePurpose": "single consolidated historical records file"
   },
   "records": [
+    {
+      "issueNumber": "20261130100010042",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010043",
+      "number": 4,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010044",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010045",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010046",
+      "number": 9,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010047",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010048",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010049",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010050",
+      "number": 8,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010051",
+      "number": 8,
+      "color": "red"
+    },
     {
       "issueNumber": "20261130100010052",
       "number": 0,
