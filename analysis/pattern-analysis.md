@@ -87,4 +87,22 @@ Sample size: **70**
 
 | Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
 |---|---|---|---|---|
-| 20261130100010674 | 6, 8, 0 | Pending | Pending | Recent + long windows; after-3 transition context |
+| 20261130100010674 | 6, 8, 0 | 0 | Hit | Actual 0 matched Top-3 (rank 3) |
+
+## Practice update — target issue 20261130100010675
+
+- Actual result for 10674: **0**. Previous prediction **6, 8, 0** = **Hit** (rank 3).
+- Dataset through **10674**; total **674** records.
+- Last 10: 3 (4x), 0 (3x).
+- Last 20: 3 (4x), 0/6/7 (3x each).
+- Last 50: 3 (9x), 0/1/6/9 (6x each).
+- Last 100: 3/6 (14x), 1 (12x).
+- Last 200: 0/9 (25x), 3 (24x).
+- Full history leaders: 8 (76), 6 (74), 1 (72), 0/3/9 (71 each).
+- After a 0, next digit counts (70 samples): 3 (11), 0 (9), 1/5 (8 each).
+- **Practice ranking for 10675: 3 → 6 → 1.** This balances strong recent frequency, long-window support and full-history frequency; no reliable causal pattern is established.
+- Status: **PENDING**.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010675 | 3, 6, 1 | Pending | Pending | Multi-window + full-history + after-0 transition |
