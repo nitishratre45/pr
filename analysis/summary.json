@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-30T10:41:41.749193+00:00",
-  "recordCount": 641,
+  "generatedAt": "2026-11-30T10:42:29.954638+00:00",
+  "recordCount": 642,
   "firstIssue": "20261130100010001",
-  "lastIssue": "20261130100010641",
+  "lastIssue": "20261130100010642",
   "firstTime": "5:31 AM",
-  "lastTime": "4:11 PM",
+  "lastTime": "4:12 PM",
   "missingIssueRanges": [],
-  "mean": 4.5725,
+  "mean": 4.5654,
   "sum": 2931,
   "big": 331,
-  "small": 310,
+  "small": 311,
   "odd": 321,
-  "even": 320,
-  "bigPct": 51.64,
-  "smallPct": 48.36,
+  "even": 321,
+  "bigPct": 51.56,
+  "smallPct": 48.44,
   "frequency": {
-    "0": 66,
+    "0": 67,
     "1": 70,
     "2": 54,
     "3": 63,
@@ -30,17 +30,17 @@
   "recent": {
     "20": {
       "count": 20,
-      "big": 10,
-      "small": 10,
+      "big": 9,
+      "small": 11,
       "frequency": {
-        "0": 1,
+        "0": 2,
         "1": 4,
         "2": 1,
         "3": 1,
         "4": 3,
         "5": 2,
         "6": 3,
-        "7": 1,
+        "7": 0,
         "8": 1,
         "9": 3
       }
@@ -50,8 +50,8 @@
       "big": 27,
       "small": 23,
       "frequency": {
-        "0": 3,
-        "1": 8,
+        "0": 4,
+        "1": 7,
         "2": 5,
         "3": 3,
         "4": 4,
@@ -67,11 +67,11 @@
       "big": 49,
       "small": 51,
       "frequency": {
-        "0": 9,
+        "0": 10,
         "1": 14,
         "2": 7,
         "3": 9,
-        "4": 12,
+        "4": 11,
         "5": 13,
         "6": 12,
         "7": 4,
@@ -81,17 +81,17 @@
     }
   },
   "latest": {
-    "issueNumber": "20261130100010641",
+    "issueNumber": "20261130100010642",
     "number": 0,
     "color": "red,violet",
-    "time": "4:11 PM",
+    "time": "4:12 PM",
     "bigSmall": "Small"
   },
   "afterLatestNumber": {
     "number": 0,
-    "sampleSize": 65,
+    "sampleSize": 66,
     "frequency": {
-      "0": 7,
+      "0": 8,
       "1": 8,
       "2": 5,
       "3": 8,
@@ -162,7 +162,7 @@
     },
     "Small": {
       "Big": 155,
-      "Small": 154
+      "Small": 155
     }
   }
 }
