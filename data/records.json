@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 505,
-    "totalCount": 505,
+    "collectedRecords": 515,
+    "totalCount": 515,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010515"
+      "last": "20261130100010525"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -3554,6 +3554,76 @@
       "color": "red",
       "time": "2:05 PM",
       "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010516",
+      "number": 5,
+      "color": "green,violet",
+      "time": "2:06 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010517",
+      "number": 8,
+      "color": "red",
+      "time": "2:07 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010518",
+      "number": 4,
+      "color": "red",
+      "time": "2:08 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010519",
+      "number": 8,
+      "color": "red",
+      "time": "2:09 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010520",
+      "number": 0,
+      "color": "red,violet",
+      "time": "2:10 PM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261130100010521",
+      "number": 8,
+      "color": "red",
+      "time": "2:11 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010522",
+      "number": 8,
+      "color": "red",
+      "time": "2:12 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010523",
+      "number": 7,
+      "color": "green",
+      "time": "2:13 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010524",
+      "number": 7,
+      "color": "green",
+      "time": "2:14 PM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261130100010525",
+      "number": 4,
+      "color": "red",
+      "time": "2:15 PM",
+      "bigSmall": "Small"
     }
   ]
 }
