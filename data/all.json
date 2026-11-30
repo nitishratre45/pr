@@ -1,8 +1,9 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-30T12:41:43.091578+00:00",
-    "dateCount": 1,
+    "generatedAt": "2026-11-30T12:44:35.773271+00:00",
+    "dateCount": 2,
     "sourceFiles": [
+      "data/records/01-12-2026.json",
       "data/records/30-11-2026.json"
     ],
     "collectedRecords": 702,
@@ -13,6 +14,7 @@
     },
     "sortOrder": "ascending",
     "missingIssueRanges": {
+      "01-12-2026": [],
       "30-11-2026": []
     }
   },

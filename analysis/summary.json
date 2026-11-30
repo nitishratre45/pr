@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-11-30T12:41:43.093475+00:00",
+  "generatedAt": "2026-11-30T12:44:35.774985+00:00",
   "recordCount": 702,
   "firstIssue": "20261130100010001",
   "lastIssue": "20261130100010702",
   "firstTime": "5:31 AM",
   "lastTime": "5:12 PM",
   "missingIssueRanges": {
+    "01-12-2026": [],
     "30-11-2026": []
   },
   "mean": 4.537,
