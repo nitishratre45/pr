@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "collectedRecords": 377,
+    "collectedRecords": 381,
     "totalCount": 500,
     "issueRange": {
       "first": "20261130100010001",
@@ -995,6 +995,26 @@
       "issueNumber": "20261130100010207",
       "number": 8,
       "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010208",
+      "number": 2,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010209",
+      "number": 6,
+      "color": "red"
+    },
+    {
+      "issueNumber": "20261130100010210",
+      "number": 3,
+      "color": "green"
+    },
+    {
+      "issueNumber": "20261130100010211",
+      "number": 0,
+      "color": "red,violet"
     },
     {
       "issueNumber": "20261130100010212",
