@@ -90,4 +90,10 @@ Sample size: **71**
 
 | Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
 |---|---|---|---|---|
-| 20261130100010689 | 3, 1, 0 | Pending | Pending | All-digit rolling windows + full history + transition after 0 |
+| 20261130100010689 | 3, 1, 0 | 2 | Miss | Actual 2 was outside Top-3 |
+
+## Actual result update — issue 20261130100010689
+
+- Actual **10689: 2** (4:59 PM, red, Small).
+- Dataset now contains **689** records through 10689.
+- Practice forecast **3 → 1 → 0** = **Miss** (actual 2 was outside Top-3).
