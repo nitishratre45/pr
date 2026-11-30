@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "collectedRecords": 391,
-    "totalCount": 391,
+    "collectedRecords": 395,
+    "totalCount": 395,
     "issueRange": {
       "first": "20261130100010001",
-      "last": "20261130100010391"
+      "last": "20261130100010395"
     },
     "sortOrder": "ascending",
     "filePurpose": "single consolidated records file starting from the specified issue",
@@ -2357,6 +2357,30 @@
       "number": 0,
       "color": "red,violet",
       "time": "12:01 PM"
+    },
+    {
+      "issueNumber": "20261130100010392",
+      "number": 0,
+      "color": "red,violet",
+      "time": "12:02 PM"
+    },
+    {
+      "issueNumber": "20261130100010393",
+      "number": 9,
+      "color": "green",
+      "time": "12:03 PM"
+    },
+    {
+      "issueNumber": "20261130100010394",
+      "number": 8,
+      "color": "red",
+      "time": "12:04 PM"
+    },
+    {
+      "issueNumber": "20261130100010395",
+      "number": 6,
+      "color": "red",
+      "time": "12:05 PM"
     }
   ]
 }
