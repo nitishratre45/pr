@@ -70,3 +70,25 @@ Sample size: **73**
 - Each row is a historical observation, not a forecast.
 - Do not treat streaks, frequencies, or conditional counts as evidence that an outcome is due.
 - Random outcomes can remain unpredictable even when historical frequencies are uneven.
+
+## Practice update — actuals 10683–10684 and target issue 20261130100010685
+
+- Actual **10683: 1** (4:53 PM, green, Small). Previous Top-3 **3, 1, 0** = **Hit, rank 2**.
+- Actual **10684: 3** (4:54 PM, green, Small). Previous Top-3 **8, 3, 6** = **Hit, rank 2**.
+- Dataset now contains **684** records through 10684.
+- Rolling digit frequencies through 10684 (digit order 0–9):
+  - Last 10: **0, 3, 0, 3, 0, 1, 0, 0, 2, 1**
+  - Last 20: **3, 3, 1, 7, 0, 1, 0, 0, 3, 2**
+  - Last 30: **3, 5, 2, 7, 0, 2, 3, 3, 3, 2**
+  - Last 50: **6, 8, 3, 11, 0, 3, 6, 4, 5, 4**
+  - Last 100: **9, 14, 8, 14, 6, 10, 12, 7, 9, 11**
+  - Last 200: **24, 22, 12, 26, 16, 17, 20, 15, 23, 25**
+  - Full history: **71, 75, 57, 74, 57, 62, 74, 64, 78, 72**
+- Historical transitions after 3 (73 samples): 0 (11), 8 (10), 4 (9), 3 (8).
+- **Practice ranking for 10685: 3 → 1 → 8.**
+- Rationale: 3 leads the last 20/30/50/200 windows; 1 is tied-highest in the last 100 and strong in the last 50/full history; 8 leads full history and is second after 3. Historical ranking only; outcomes remain random and not reliably predictable.
+- Status: **PENDING**.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010685 | 3, 1, 8 | Pending | Pending | All-digit rolling windows + full history + transition after 3 |
