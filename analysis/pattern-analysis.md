@@ -97,3 +97,23 @@ Sample size: **57**
 - Actual **10687: 3** (4:57 PM, green, Small).
 - Dataset now contains **687** records through 10687.
 - Practice forecast **3 → 1 → 8** = **Hit, rank 1**.
+
+## Practice forecast — target issue 20261130100010688
+
+- Latest actual available: **10687 = 3**. Dataset contains **687** records through 10687.
+- Rolling digit frequencies through 10687 (digit order 0–9):
+  - Last 10: **0, 1, 1, 3, 0, 2, 0, 0, 2, 1**
+  - Last 20: **2, 3, 2, 6, 0, 2, 0, 0, 3, 2**
+  - Last 30: **3, 4, 3, 8, 0, 3, 3, 1, 3, 2**
+  - Last 50: **6, 7, 4, 12, 0, 3, 5, 4, 5, 4**
+  - Last 100: **9, 14, 9, 15, 5, 11, 12, 6, 8, 11**
+  - Last 200: **24, 21, 13, 26, 16, 18, 20, 14, 23, 25**
+  - Full history: **71, 75, 58, 75, 57, 63, 74, 64, 78, 72**
+- Historical transitions after 3 (74 samples): 0 (11), 8 (10), 4 (9), 3 (8).
+- **Practice ranking for 10688: 3 → 0 → 8.**
+- Rationale: 3 leads recent windows; 0 is most frequent historical follower after 3 and strong in the last 200; 8 leads full history and is second-most frequent after 3. Descriptive ranking only; random outcomes are not reliably predictable.
+- Status: **PENDING**.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010688 | 3, 0, 8 | Pending | Pending | All-digit rolling windows + full history + transition after 3 |
