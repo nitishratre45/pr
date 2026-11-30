@@ -1,70 +1,70 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T17:27:58.900055+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T17:28:58.529708+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
-- Records: **911**
-- Issue range: 20261130100010001 to 20261130100010911
-- Time range: **5:31 AM–8:41 PM**
+- Records: **971**
+- Issue range: 20261130100010001 to 20261130100010971
+- Time range: **5:31 AM–9:41 PM**
 - Missing issue ranges declared in source: **{'01-12-2026': [], '30-11-2026': []}**
 
 ## Overall distribution
-- Big: **465 (51.04%)**; Small: **446 (48.96%)**
-- Odd: **451**; Even: **460**
-- Mean: **4.5324**; Sum: **4129**; Shannon entropy: **3.3183 bits**
+- Big: **504 (51.91%)**; Small: **467 (48.09%)**
+- Odd: **486**; Even: **485**
+- Mean: **4.5767**; Sum: **4444**; Shannon entropy: **3.3184 bits**
 
 | Number | Count | Share |
 |---:|---:|---:|
-| 0 | 99 | 10.87% |
-| 1 | 88 | 9.66% |
-| 2 | 80 | 8.78% |
-| 3 | 95 | 10.43% |
-| 4 | 84 | 9.22% |
-| 5 | 91 | 9.99% |
-| 6 | 95 | 10.43% |
-| 7 | 87 | 9.55% |
-| 8 | 102 | 11.20% |
-| 9 | 90 | 9.88% |
+| 0 | 103 | 10.61% |
+| 1 | 93 | 9.58% |
+| 2 | 84 | 8.65% |
+| 3 | 98 | 10.09% |
+| 4 | 89 | 9.17% |
+| 5 | 101 | 10.40% |
+| 6 | 100 | 10.30% |
+| 7 | 95 | 9.78% |
+| 8 | 109 | 11.23% |
+| 9 | 99 | 10.20% |
 
 ## Rolling windows
 
 | Window | Big | Small |
 |---:|---:|---:|
 | 20 | 11 | 9 |
-| 50 | 22 | 28 |
-| 100 | 48 | 52 |
+| 50 | 32 | 18 |
+| 100 | 55 | 45 |
 
-## Results historically following latest number (8)
+## Results historically following latest number (1)
 
-Sample size: **101**
+Sample size: **92**
 
 | Next number | Count |
 |---:|---:|
-| 0 | 11 |
-| 1 | 12 |
-| 2 | 10 |
-| 3 | 9 |
-| 4 | 14 |
+| 0 | 13 |
+| 1 | 11 |
+| 2 | 6 |
+| 3 | 11 |
+| 4 | 6 |
 | 5 | 10 |
-| 6 | 9 |
-| 7 | 6 |
-| 8 | 11 |
-| 9 | 9 |
+| 6 | 7 |
+| 7 | 13 |
+| 8 | 5 |
+| 9 | 10 |
 
 ## Most common consecutive pairs
 
 | Pair | Count |
 |---|---:|
-| 9 → 8 | 17 |
-| 5 → 5 | 16 |
-| 3 → 0 | 15 |
-| 2 → 8 | 14 |
-| 8 → 4 | 14 |
-| 0 → 3 | 14 |
+| 9 → 8 | 19 |
+| 5 → 5 | 17 |
+| 2 → 8 | 16 |
+| 3 → 0 | 16 |
+| 8 → 4 | 15 |
+| 0 → 3 | 15 |
+| 4 → 6 | 14 |
+| 6 → 8 | 14 |
+| 7 → 9 | 14 |
 | 0 → 0 | 14 |
-| 4 → 6 | 13 |
-| 3 → 3 | 13 |
-| 1 → 0 | 13 |
 
 ## Interpretation guardrails
 - Each row is a historical observation, not a forecast.
