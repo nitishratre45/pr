@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-30T11:04:05.312085+00:00",
-  "recordCount": 663,
+  "generatedAt": "2026-11-30T11:04:42.064144+00:00",
+  "recordCount": 664,
   "firstIssue": "20261130100010001",
-  "lastIssue": "20261130100010663",
+  "lastIssue": "20261130100010664",
   "firstTime": "5:31 AM",
-  "lastTime": "4:33 PM",
+  "lastTime": "4:34 PM",
   "missingIssueRanges": [],
-  "mean": 4.5837,
-  "sum": 3039,
+  "mean": 4.5783,
+  "sum": 3040,
   "big": 344,
-  "small": 319,
-  "odd": 333,
+  "small": 320,
+  "odd": 334,
   "even": 330,
-  "bigPct": 51.89,
-  "smallPct": 48.11,
+  "bigPct": 51.81,
+  "smallPct": 48.19,
   "frequency": {
     "0": 68,
-    "1": 71,
+    "1": 72,
     "2": 56,
     "3": 67,
     "4": 57,
@@ -26,7 +26,7 @@
     "8": 75,
     "9": 70
   },
-  "entropyBits": 3.3153,
+  "entropyBits": 3.3151,
   "recent": {
     "20": {
       "count": 20,
@@ -34,9 +34,9 @@
       "small": 7,
       "frequency": {
         "0": 0,
-        "1": 1,
+        "1": 2,
         "2": 2,
-        "3": 4,
+        "3": 3,
         "4": 0,
         "5": 1,
         "6": 4,
@@ -47,15 +47,15 @@
     },
     "50": {
       "count": 50,
-      "big": 29,
-      "small": 21,
+      "big": 28,
+      "small": 22,
       "frequency": {
         "0": 5,
-        "1": 5,
+        "1": 6,
         "2": 3,
         "3": 5,
         "4": 3,
-        "5": 6,
+        "5": 5,
         "6": 9,
         "7": 5,
         "8": 3,
@@ -68,8 +68,8 @@
       "small": 44,
       "frequency": {
         "0": 7,
-        "1": 12,
-        "2": 9,
+        "1": 13,
+        "2": 8,
         "3": 10,
         "4": 6,
         "5": 10,
@@ -81,26 +81,26 @@
     }
   },
   "latest": {
-    "issueNumber": "20261130100010663",
-    "number": 6,
-    "time": "4:33 PM",
-    "color": "red",
-    "bigSmall": "Big"
+    "issueNumber": "20261130100010664",
+    "number": 1,
+    "time": "4:34 PM",
+    "color": "green",
+    "bigSmall": "Small"
   },
   "afterLatestNumber": {
-    "number": 6,
-    "sampleSize": 73,
+    "number": 1,
+    "sampleSize": 71,
     "frequency": {
-      "0": 10,
-      "1": 4,
-      "2": 8,
-      "3": 7,
-      "4": 6,
-      "5": 5,
-      "6": 10,
-      "7": 7,
-      "8": 10,
-      "9": 6
+      "0": 9,
+      "1": 9,
+      "2": 4,
+      "3": 8,
+      "4": 5,
+      "5": 7,
+      "6": 6,
+      "7": 8,
+      "8": 5,
+      "9": 10
     }
   },
   "topPairs": [
@@ -158,7 +158,7 @@
   "bigSmallTransitions": {
     "Big": {
       "Big": 183,
-      "Small": 160
+      "Small": 161
     },
     "Small": {
       "Big": 161,
