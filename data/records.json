@@ -12,7 +12,9 @@
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
     "bigSmallRule": "0-4 = Small; 5-9 = Big",
     "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
-    "missingIssueRanges": []
+    "missingIssueRanges": [],
+    "date": "30-11-2026",
+    "dateSource": "Derived from the first 8 digits (YYYYMMDD) of issueNumber"
   },
   "records": [
     {
