@@ -1,30 +1,30 @@
 # Automated Pattern Analysis
 
-> Generated 2026-11-30T11:12:13.052312+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
+> Generated 2026-11-30T11:13:23.445019+00:00. Descriptive statistics only; historical patterns do not guarantee future outcomes.
 
 ## Dataset
-- Records: **671**
-- Issue range: 20261130100010001 to 20261130100010671
-- Time range: **5:31 AM–4:41 PM**
+- Records: **672**
+- Issue range: 20261130100010001 to 20261130100010672
+- Time range: **5:31 AM–4:42 PM**
 - Missing issue ranges declared in source: **[]**
 
 ## Overall distribution
-- Big: **345 (51.42%)**; Small: **326 (48.58%)**
-- Odd: **337**; Even: **334**
-- Mean: **4.5589**; Sum: **3059**; Shannon entropy: **3.315 bits**
+- Big: **346 (51.49%)**; Small: **326 (48.51%)**
+- Odd: **338**; Even: **334**
+- Mean: **4.5655**; Sum: **3068**; Shannon entropy: **3.3149 bits**
 
 | Number | Count | Share |
 |---:|---:|---:|
-| 0 | 70 | 10.43% |
-| 1 | 72 | 10.73% |
-| 2 | 57 | 8.49% |
-| 3 | 70 | 10.43% |
-| 4 | 57 | 8.49% |
-| 5 | 61 | 9.09% |
-| 6 | 74 | 11.03% |
-| 7 | 64 | 9.54% |
-| 8 | 76 | 11.33% |
-| 9 | 70 | 10.43% |
+| 0 | 70 | 10.42% |
+| 1 | 72 | 10.71% |
+| 2 | 57 | 8.48% |
+| 3 | 70 | 10.42% |
+| 4 | 57 | 8.48% |
+| 5 | 61 | 9.08% |
+| 6 | 74 | 11.01% |
+| 7 | 64 | 9.52% |
+| 8 | 76 | 11.31% |
+| 9 | 71 | 10.57% |
 
 ## Rolling windows
 
@@ -34,22 +34,22 @@
 | 50 | 24 | 26 |
 | 100 | 52 | 48 |
 
-## Results historically following latest number (3)
+## Results historically following latest number (9)
 
-Sample size: **69**
+Sample size: **70**
 
 | Next number | Count |
 |---:|---:|
-| 0 | 10 |
-| 1 | 6 |
+| 0 | 3 |
+| 1 | 5 |
 | 2 | 6 |
-| 3 | 8 |
-| 4 | 9 |
-| 5 | 3 |
-| 6 | 6 |
-| 7 | 6 |
-| 8 | 9 |
-| 9 | 6 |
+| 3 | 5 |
+| 4 | 5 |
+| 5 | 7 |
+| 6 | 10 |
+| 7 | 8 |
+| 8 | 13 |
+| 9 | 8 |
 
 ## Most common consecutive pairs
 
@@ -70,27 +70,3 @@ Sample size: **69**
 - Each row is a historical observation, not a forecast.
 - Do not treat streaks, frequencies, or conditional counts as evidence that an outcome is due.
 - Random outcomes can remain unpredictable even when historical frequencies are uneven.
-
----
-
-## Practice update — target issue 20261130100010672
-
-- Dataset refreshed through issue **20261130100010671** (671 records).
-- Latest observed sequence: **2 → 0 → 3**.
-- Top digits by window:
-  - Last 10: 3 (3x), then 0 and 2 (2x each).
-  - Last 20: 3 and 6 (4x each), then 2 and 7 (3x each).
-  - Last 50: 3 (8x), 6 (7x), 1 (6x).
-  - Last 100: 6 (14x), 3 (13x), 1 (12x).
-  - Last 200: 9 (25x), 0 (24x), 3 (23x).
-- Full history leaders: 8 (76), 6 (74), 1 (72).
-- After a historical 3, next-digit counts (69 samples): 0 (10), 4 (9), 8 (9), 3 (8); this is descriptive, not predictive proof.
-- Exact prior context 2→0→3 has no historical matching sample, so order-3 transition evidence is unavailable.
-- **Practice ranking for 10672: 3 → 6 → 0.**
-- Status: **PENDING** — grade only after actual result is provided.
-
-| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
-|---|---|---|---|---|
-| 20261130100010672 | 3, 6, 0 | Pending | Pending | Multiple windows + first-order transition; exact 2→0→3 context unseen |
-
-> This is a practice ranking, not a calibrated probability or guarantee. Historical draws may be independent.
