@@ -2,7 +2,7 @@
   "metadata": {
     "pageStart": 2,
     "pageEnd": 19,
-    "suppliedPages": 33,
+    "suppliedPages": 34,
     "collectedRecords": 340,
     "totalCount": 500,
     "issueRange": {
@@ -43,12 +43,12 @@
       32,
       33,
       34,
+      35,
       36
     ],
     "missingPages": [
       1,
       20,
-      35,
       37,
       38,
       39,
