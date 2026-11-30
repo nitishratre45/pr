@@ -421,3 +421,142 @@ Earlier occurrences only; the final record itself has no known next result.
 - Correlations and conditional percentages can arise by chance.
 - Always interpret rates alongside sample counts; short sequence matches are especially sparse.
 - This report is retrospective and does not guarantee or establish the next result.
+
+
+---
+
+# Further Statistical Diagnostics (追加)
+
+## 27. First-half vs second-half frequency drift
+| Number | First half | Second half | Difference |
+|---:|---:|---:|---:|
+| 0 | 20 | 25 | 5 |
+| 1 | 18 | 29 | 11 |
+| 2 | 21 | 21 | 0 |
+| 3 | 21 | 24 | 3 |
+| 4 | 22 | 16 | -6 |
+| 5 | 26 | 19 | -7 |
+| 6 | 24 | 27 | 3 |
+| 7 | 23 | 22 | -1 |
+| 8 | 28 | 26 | -2 |
+| 9 | 24 | 19 | -5 |
+
+## 28. Repeat-gap distribution by digit
+Gap = distance in record positions between consecutive appearances.
+| Digit | Occurrences | Mean gap | Median gap | Maximum gap |
+|---:|---:|---:|---:|---:|
+| 0 | 45 | 9.64 | 8 | 34 |
+| 1 | 47 | 9.09 | 5 | 41 |
+| 2 | 42 | 11.02 | 5 | 76 |
+| 3 | 45 | 10.07 | 9 | 32 |
+| 4 | 38 | 11.92 | 10 | 40 |
+| 5 | 45 | 9.80 | 5 | 38 |
+| 6 | 51 | 8.78 | 6 | 33 |
+| 7 | 45 | 10.09 | 8 | 31 |
+| 8 | 54 | 7.75 | 7 | 28 |
+| 9 | 43 | 10.57 | 10 | 28 |
+
+## 29. Autocorrelation extended to 30 lags
+| Lag | Correlation |
+|---:|---:|
+| 1 | 0.0448 |
+| 2 | 0.0152 |
+| 3 | -0.0245 |
+| 4 | -0.0172 |
+| 5 | 0.0119 |
+| 6 | 0.0302 |
+| 7 | 0.0327 |
+| 8 | 0.0010 |
+| 9 | 0.0477 |
+| 10 | -0.0548 |
+| 11 | -0.0330 |
+| 12 | 0.0539 |
+| 13 | -0.0084 |
+| 14 | -0.0798 |
+| 15 | -0.0513 |
+| 16 | -0.0646 |
+| 17 | 0.0054 |
+| 18 | 0.1088 |
+| 19 | -0.0397 |
+| 20 | -0.0169 |
+| 21 | 0.0706 |
+| 22 | 0.0010 |
+| 23 | -0.0919 |
+| 24 | 0.0198 |
+| 25 | 0.1042 |
+| 26 | 0.0806 |
+| 27 | 0.0583 |
+| 28 | -0.0044 |
+| 29 | -0.0015 |
+| 30 | 0.0504 |
+
+## 30. Ten-record local Big/Small swings
+| Positions | Big | Small |
+|---|---:|---:|
+| 1–10 | 3 | 7 |
+| 11–20 | 4 | 6 |
+| 21–30 | 8 | 2 |
+| 31–40 | 4 | 6 |
+| 41–50 | 6 | 4 |
+| 51–60 | 7 | 3 |
+| 61–70 | 9 | 1 |
+| 71–80 | 5 | 5 |
+| 81–90 | 6 | 4 |
+| 91–100 | 9 | 1 |
+| 101–110 | 4 | 6 |
+| 111–120 | 4 | 6 |
+| 121–130 | 7 | 3 |
+| 131–140 | 3 | 7 |
+| 141–150 | 8 | 2 |
+| 151–160 | 6 | 4 |
+| 161–170 | 4 | 6 |
+| 171–180 | 5 | 5 |
+| 181–190 | 5 | 5 |
+| 191–200 | 6 | 4 |
+| 201–210 | 4 | 6 |
+| 211–220 | 5 | 5 |
+| 221–230 | 5 | 5 |
+| 231–240 | 4 | 6 |
+| 241–250 | 5 | 5 |
+| 251–260 | 5 | 5 |
+| 261–270 | 8 | 2 |
+| 271–280 | 3 | 7 |
+| 281–290 | 6 | 4 |
+| 291–300 | 4 | 6 |
+| 301–310 | 8 | 2 |
+| 311–320 | 5 | 5 |
+| 321–330 | 5 | 5 |
+| 331–340 | 6 | 4 |
+| 341–350 | 4 | 6 |
+| 351–360 | 6 | 4 |
+| 361–370 | 6 | 4 |
+| 371–380 | 9 | 1 |
+| 381–390 | 4 | 6 |
+| 391–400 | 4 | 6 |
+| 401–410 | 4 | 6 |
+| 411–420 | 4 | 6 |
+| 421–430 | 2 | 8 |
+| 431–440 | 3 | 7 |
+| 441–450 | 5 | 5 |
+| 451–455 | 1 | 4 |
+
+## 31. Repeated-run frequency
+| Consecutive identical digits | Number of runs |
+|---:|---:|
+| 2 | 40 |
+| 3 | 5 |
+
+## 32. Big/Small transition balance
+| Transition | Count |
+|---|---:|
+| Small → Small | 106 |
+| Small → Big | 110 |
+| Big → Small | 110 |
+| Big → Big | 128 |
+
+## 33. Interpretation and limitations
+- Half-to-half frequency drift describes this sample, not a proven regime change.
+- Repeat-gap averages do not imply a digit is due.
+- Testing many autocorrelation lags creates multiple-comparison risk; isolated peaks can occur by chance.
+- Small ten-record blocks naturally fluctuate.
+- This is historical analysis only, not a reliable prediction or betting recommendation.
