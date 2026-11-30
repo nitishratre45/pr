@@ -70,3 +70,27 @@ Sample size: **69**
 - Each row is a historical observation, not a forecast.
 - Do not treat streaks, frequencies, or conditional counts as evidence that an outcome is due.
 - Random outcomes can remain unpredictable even when historical frequencies are uneven.
+
+---
+
+## Practice update — target issue 20261130100010672
+
+- Dataset refreshed through issue **20261130100010671** (671 records).
+- Latest observed sequence: **2 → 0 → 3**.
+- Top digits by window:
+  - Last 10: 3 (3x), then 0 and 2 (2x each).
+  - Last 20: 3 and 6 (4x each), then 2 and 7 (3x each).
+  - Last 50: 3 (8x), 6 (7x), 1 (6x).
+  - Last 100: 6 (14x), 3 (13x), 1 (12x).
+  - Last 200: 9 (25x), 0 (24x), 3 (23x).
+- Full history leaders: 8 (76), 6 (74), 1 (72).
+- After a historical 3, next-digit counts (69 samples): 0 (10), 4 (9), 8 (9), 3 (8); this is descriptive, not predictive proof.
+- Exact prior context 2→0→3 has no historical matching sample, so order-3 transition evidence is unavailable.
+- **Practice ranking for 10672: 3 → 6 → 0.**
+- Status: **PENDING** — grade only after actual result is provided.
+
+| Target issue | Prediction (Top 3) | Actual | Hit? | Notes |
+|---|---|---|---|---|
+| 20261130100010672 | 3, 6, 0 | Pending | Pending | Multiple windows + first-order transition; exact 2→0→3 context unseen |
+
+> This is a practice ranking, not a calibrated probability or guarantee. Historical draws may be independent.
