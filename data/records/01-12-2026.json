@@ -2,8 +2,8 @@
   "metadata": {
     "date": "01-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 307,
-    "totalCount": 307,
+    "collectedRecords": 308,
+    "totalCount": 308,
     "issueRange": {
       "start": "20261201100010001",
       "end": "20261201100010320"
@@ -13,10 +13,6 @@
     "bigSmallRule": "0-4 = Small; 5-9 = Big (derived from number)",
     "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
     "missingIssueRanges": [
-      {
-        "start": "20261201100010098",
-        "end": "20261201100010098"
-      },
       {
         "start": "20261201100010249",
         "end": "20261201100010258"
@@ -706,6 +702,13 @@
       "time": "7:07 AM",
       "color": "red",
       "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010098",
+      "number": "9",
+      "time": "7:08 AM",
+      "color": "green",
+      "bigSmall": "Big"
     },
     {
       "issueNumber": "20261201100010099",
