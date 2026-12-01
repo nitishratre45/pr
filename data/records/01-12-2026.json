@@ -2,14 +2,74 @@
   "metadata": {
     "date": "01-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 0,
-    "totalCount": 0,
-    "issueRange": {},
+    "collectedRecords": 8,
+    "totalCount": 8,
+    "issueRange": {
+      "start": "20261201100010001",
+      "end": "20261201100010008"
+    },
     "sortOrder": "ascending",
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
     "bigSmallRule": "0-4 = Small; 5-9 = Big (derived from number)",
     "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
     "missingIssueRanges": []
   },
-  "records": []
+  "records": [
+    {
+      "issueNumber": "20261201100010001",
+      "number": "2",
+      "time": "5:31 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010002",
+      "number": "3",
+      "time": "5:32 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010003",
+      "number": "5",
+      "time": "5:33 AM",
+      "color": "green,violet",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010004",
+      "number": "7",
+      "time": "5:34 AM",
+      "color": "green",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010005",
+      "number": "2",
+      "time": "5:35 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010006",
+      "number": "8",
+      "time": "5:36 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010007",
+      "number": "6",
+      "time": "5:37 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010008",
+      "number": "2",
+      "time": "5:38 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    }
+  ]
 }
