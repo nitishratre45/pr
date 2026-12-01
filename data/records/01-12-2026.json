@@ -2,8 +2,8 @@
   "metadata": {
     "date": "01-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 298,
-    "totalCount": 298,
+    "collectedRecords": 307,
+    "totalCount": 307,
     "issueRange": {
       "start": "20261201100010001",
       "end": "20261201100010320"
@@ -14,7 +14,7 @@
     "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
     "missingIssueRanges": [
       {
-        "start": "20261201100010089",
+        "start": "20261201100010098",
         "end": "20261201100010098"
       },
       {
@@ -641,6 +641,69 @@
       "issueNumber": "20261201100010088",
       "number": "2",
       "time": "6:58 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010089",
+      "number": "6",
+      "time": "6:59 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010090",
+      "number": "4",
+      "time": "7:00 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010091",
+      "number": "8",
+      "time": "7:01 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010092",
+      "number": "3",
+      "time": "7:02 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010093",
+      "number": "4",
+      "time": "7:03 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010094",
+      "number": "3",
+      "time": "7:04 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010095",
+      "number": "2",
+      "time": "7:05 AM",
+      "color": "red",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010096",
+      "number": "3",
+      "time": "7:06 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010097",
+      "number": "4",
+      "time": "7:07 AM",
       "color": "red",
       "bigSmall": "Small"
     },
