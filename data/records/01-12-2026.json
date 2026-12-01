@@ -2,11 +2,11 @@
   "metadata": {
     "date": "01-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 238,
-    "totalCount": 238,
+    "collectedRecords": 248,
+    "totalCount": 248,
     "issueRange": {
       "start": "20261201100010001",
-      "end": "20261201100010288"
+      "end": "20261201100010298"
     },
     "sortOrder": "ascending",
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
@@ -16,6 +16,10 @@
       {
         "start": "20261201100010029",
         "end": "20261201100010048"
+      },
+      {
+        "start": "20261201100010219",
+        "end": "20261201100010228"
       }
     ]
   },
@@ -1684,6 +1688,76 @@
       "number": "8",
       "time": "10:18 AM",
       "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010289",
+      "number": "0",
+      "time": "10:19 AM",
+      "color": "red,violet",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010290",
+      "number": "8",
+      "time": "10:20 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010291",
+      "number": "7",
+      "time": "10:21 AM",
+      "color": "green",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010292",
+      "number": "1",
+      "time": "10:22 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010293",
+      "number": "6",
+      "time": "10:23 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010294",
+      "number": "6",
+      "time": "10:24 AM",
+      "color": "red",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261201100010295",
+      "number": "3",
+      "time": "10:25 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010296",
+      "number": "3",
+      "time": "10:26 AM",
+      "color": "green",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010297",
+      "number": "0",
+      "time": "10:27 AM",
+      "color": "red,violet",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261201100010298",
+      "number": "9",
+      "time": "10:28 AM",
+      "color": "green",
       "bigSmall": "Big"
     }
   ]
