@@ -2,18 +2,18 @@
   "metadata": {
     "date": "02-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 239,
-    "totalCount": 239,
+    "collectedRecords": 259,
+    "totalCount": 259,
     "issueRange": {
       "start": "20261202100010001",
-      "end": "20261202100010239"
+      "end": "20261202100010259"
     },
     "sortOrder": "ascending",
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
     "bigSmallRule": "0-4 = Small; 5-9 = Big (derived from number)",
     "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
     "missingIssueRanges": [],
-    "collectionNote": "All received issue records 001-239 are now collected with no gaps; later issues are pending."
+    "collectionNote": "All received issue records 001-259 are collected with no gaps; later issues are pending."
   },
   "records": [
     {
@@ -1688,6 +1688,146 @@
       "color": "red,violet",
       "time": "9:29 AM",
       "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010240",
+      "number": "8",
+      "color": "red",
+      "time": "9:30 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010241",
+      "number": "3",
+      "color": "green",
+      "time": "9:31 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010242",
+      "number": "0",
+      "color": "red,violet",
+      "time": "9:32 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010243",
+      "number": "7",
+      "color": "green",
+      "time": "9:33 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010244",
+      "number": "6",
+      "color": "red",
+      "time": "9:34 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010245",
+      "number": "6",
+      "color": "red",
+      "time": "9:35 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010246",
+      "number": "1",
+      "color": "green",
+      "time": "9:36 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010247",
+      "number": "8",
+      "color": "red",
+      "time": "9:37 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010248",
+      "number": "1",
+      "color": "green",
+      "time": "9:38 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010249",
+      "number": "1",
+      "color": "green",
+      "time": "9:39 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010250",
+      "number": "7",
+      "color": "green",
+      "time": "9:40 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010251",
+      "number": "5",
+      "color": "green,violet",
+      "time": "9:41 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010252",
+      "number": "2",
+      "color": "red",
+      "time": "9:42 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010253",
+      "number": "8",
+      "color": "red",
+      "time": "9:43 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010254",
+      "number": "6",
+      "color": "red",
+      "time": "9:44 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010255",
+      "number": "5",
+      "color": "green,violet",
+      "time": "9:45 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010256",
+      "number": "6",
+      "color": "red",
+      "time": "9:46 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010257",
+      "number": "1",
+      "color": "green",
+      "time": "9:47 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010258",
+      "number": "9",
+      "color": "green",
+      "time": "9:48 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010259",
+      "number": "7",
+      "color": "green",
+      "time": "9:49 AM",
+      "bigSmall": "Big"
     }
   ]
 }
