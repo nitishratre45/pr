@@ -6,7 +6,7 @@
     "totalCount": 19,
     "issueRange": {
       "start": "20261202100010001",
-      "end": "2026120210001019"
+      "end": "20261202100010019"
     },
     "sortOrder": "ascending",
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
@@ -80,70 +80,70 @@
       "bigSmall": "Big"
     },
     {
-      "issueNumber": "2026120210001010",
+      "issueNumber": "20261202100010010",
       "number": "5",
       "color": "green,violet",
       "time": "5:40 AM",
       "bigSmall": "Big"
     },
     {
-      "issueNumber": "2026120210001011",
+      "issueNumber": "20261202100010011",
       "number": "4",
       "color": "red",
       "time": "5:41 AM",
       "bigSmall": "Small"
     },
     {
-      "issueNumber": "2026120210001012",
+      "issueNumber": "20261202100010012",
       "number": "7",
       "color": "green",
       "time": "5:42 AM",
       "bigSmall": "Big"
     },
     {
-      "issueNumber": "2026120210001013",
+      "issueNumber": "20261202100010013",
       "number": "7",
       "color": "green",
       "time": "5:43 AM",
       "bigSmall": "Big"
     },
     {
-      "issueNumber": "2026120210001014",
+      "issueNumber": "20261202100010014",
       "number": "8",
       "color": "red",
       "time": "5:44 AM",
       "bigSmall": "Big"
     },
     {
-      "issueNumber": "2026120210001015",
+      "issueNumber": "20261202100010015",
       "number": "8",
       "color": "red",
       "time": "5:45 AM",
       "bigSmall": "Big"
     },
     {
-      "issueNumber": "2026120210001016",
+      "issueNumber": "20261202100010016",
       "number": "3",
       "color": "green",
       "time": "5:46 AM",
       "bigSmall": "Small"
     },
     {
-      "issueNumber": "2026120210001017",
+      "issueNumber": "20261202100010017",
       "number": "0",
       "color": "red,violet",
       "time": "5:47 AM",
       "bigSmall": "Small"
     },
     {
-      "issueNumber": "2026120210001018",
+      "issueNumber": "20261202100010018",
       "number": "4",
       "color": "red",
       "time": "5:48 AM",
       "bigSmall": "Small"
     },
     {
-      "issueNumber": "2026120210001019",
+      "issueNumber": "20261202100010019",
       "number": "6",
       "color": "red",
       "time": "5:49 AM",
