@@ -2,8 +2,8 @@
   "metadata": {
     "date": "02-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 229,
-    "totalCount": 229,
+    "collectedRecords": 239,
+    "totalCount": 239,
     "issueRange": {
       "start": "20261202100010001",
       "end": "20261202100010239"
@@ -12,10 +12,8 @@
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
     "bigSmallRule": "0-4 = Small; 5-9 = Big (derived from number)",
     "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
-    "missingIssueRanges": [
-      "070-079"
-    ],
-    "collectionNote": "Partial data: issues 001-069 and 080-239 collected; issues 070-079 are missing and will be added when provided. Later issues are pending."
+    "missingIssueRanges": [],
+    "collectionNote": "All received issue records 001-239 are now collected with no gaps; later issues are pending."
   },
   "records": [
     {
@@ -499,6 +497,76 @@
       "number": "2",
       "color": "red",
       "time": "6:39 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010070",
+      "number": "2",
+      "color": "red",
+      "time": "6:40 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010071",
+      "number": "7",
+      "color": "green",
+      "time": "6:41 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010072",
+      "number": "7",
+      "color": "green",
+      "time": "6:42 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010073",
+      "number": "5",
+      "color": "green,violet",
+      "time": "6:43 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010074",
+      "number": "6",
+      "color": "red",
+      "time": "6:44 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010075",
+      "number": "6",
+      "color": "red",
+      "time": "6:45 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010076",
+      "number": "3",
+      "color": "green",
+      "time": "6:46 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010077",
+      "number": "1",
+      "color": "green",
+      "time": "6:47 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010078",
+      "number": "6",
+      "color": "red",
+      "time": "6:48 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010079",
+      "number": "4",
+      "color": "red",
+      "time": "6:49 AM",
       "bigSmall": "Small"
     },
     {
