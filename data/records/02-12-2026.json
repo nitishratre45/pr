@@ -2,11 +2,11 @@
   "metadata": {
     "date": "02-12-2026",
     "dateSource": "Derived from issueNumber prefix YYYYMMDD",
-    "collectedRecords": 229,
-    "totalCount": 229,
+    "collectedRecords": 219,
+    "totalCount": 219,
     "issueRange": {
       "start": "20261202100010001",
-      "end": "2026120210001199"
+      "end": "20261202100010239"
     },
     "sortOrder": "ascending",
     "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
@@ -1550,76 +1550,6 @@
       "number": "0",
       "color": "red,violet",
       "time": "9:29 AM",
-      "bigSmall": "Small"
-    },
-    {
-      "issueNumber": "2026120210001190",
-      "number": "8",
-      "color": "red",
-      "time": "8:40 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001191",
-      "number": "2",
-      "color": "red",
-      "time": "8:41 AM",
-      "bigSmall": "Small"
-    },
-    {
-      "issueNumber": "2026120210001192",
-      "number": "7",
-      "color": "green",
-      "time": "8:42 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001193",
-      "number": "1",
-      "color": "green",
-      "time": "8:43 AM",
-      "bigSmall": "Small"
-    },
-    {
-      "issueNumber": "2026120210001194",
-      "number": "6",
-      "color": "red",
-      "time": "8:44 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001195",
-      "number": "5",
-      "color": "green,violet",
-      "time": "8:45 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001196",
-      "number": "6",
-      "color": "red",
-      "time": "8:46 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001197",
-      "number": "8",
-      "color": "red",
-      "time": "8:47 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001198",
-      "number": "5",
-      "color": "green,violet",
-      "time": "8:48 AM",
-      "bigSmall": "Big"
-    },
-    {
-      "issueNumber": "2026120210001199",
-      "number": "1",
-      "color": "green",
-      "time": "8:49 AM",
       "bigSmall": "Small"
     }
   ]
