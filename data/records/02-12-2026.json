@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "date": "02-12-2026",
+    "dateSource": "Derived from issueNumber prefix YYYYMMDD",
+    "collectedRecords": 9,
+    "totalCount": 9,
+    "issueRange": {
+      "start": "20261202100010001",
+      "end": "20261202100010009"
+    },
+    "sortOrder": "ascending",
+    "timeRule": "Issue suffix 001 starts at 5:31 AM; add 1 minute per issue",
+    "bigSmallRule": "0-4 = Small; 5-9 = Big (derived from number)",
+    "colorRule": "Odd = green; even = red; 0 = red,violet; 5 = green,violet",
+    "missingIssueRanges": [],
+    "collectionNote": "Partial data: records 001-009 only; source response also contained an unrelated 01-12-2026 record, which was excluded."
+  },
+  "records": [
+    {
+      "issueNumber": "20261202100010001",
+      "number": "1",
+      "color": "green",
+      "time": "5:31 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010002",
+      "number": "3",
+      "color": "green",
+      "time": "5:32 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010003",
+      "number": "7",
+      "color": "green",
+      "time": "5:33 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010004",
+      "number": "6",
+      "color": "red",
+      "time": "5:34 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010005",
+      "number": "3",
+      "color": "green",
+      "time": "5:35 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010006",
+      "number": "1",
+      "color": "green",
+      "time": "5:36 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010007",
+      "number": "2",
+      "color": "red",
+      "time": "5:37 AM",
+      "bigSmall": "Small"
+    },
+    {
+      "issueNumber": "20261202100010008",
+      "number": "6",
+      "color": "red",
+      "time": "5:38 AM",
+      "bigSmall": "Big"
+    },
+    {
+      "issueNumber": "20261202100010009",
+      "number": "6",
+      "color": "red",
+      "time": "5:39 AM",
+      "bigSmall": "Big"
+    }
+  ]
+}
